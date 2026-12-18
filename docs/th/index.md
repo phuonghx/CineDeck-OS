@@ -4,6 +4,10 @@
 
 [ดาวน์โหลด](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [ดูตัวอย่าง](https://phuonghx.github.io/CineDeck-OS/th/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![หน้าหลัก](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## โรงหนังในมือคุณ
 
 เลือกดูหน้าจอรีโมต ตัวอย่างนี้ใช้ภาพหน้าจอและไม่ส่งคำสั่งไปยังอุปกรณ์

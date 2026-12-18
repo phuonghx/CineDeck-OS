@@ -4,6 +4,10 @@ Films, applications et sources sur un seul écran. Pilotez la séance depuis vot
 
 [Télécharger](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Aperçu](https://phuonghx.github.io/CineDeck-OS/fr/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![Écran d’accueil](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## Le cinéma dans la poche
 
 Explorez les trois vues de la télécommande. Cette démo utilise des captures et ne transmet aucune commande.

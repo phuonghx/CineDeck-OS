@@ -4,6 +4,10 @@ Your movies, apps and inputs on one screen. Control the show from your phone.
 
 [Download](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Preview](https://phuonghx.github.io/CineDeck-OS/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![Home screen](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## A cinema in your pocket
 
 Pick a view to explore the phone remote. This demo uses screenshots and sends no commands.

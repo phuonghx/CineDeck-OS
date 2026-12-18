@@ -24,7 +24,13 @@
     "share": "Share",
     "copied": "Link copied",
     "screen": "Home screen",
-    "picker": "Language picker"
+    "picker": "Language picker",
+    "prev": "Previous image",
+    "next": "Next image",
+    "close": "Close",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "description": "CineDeck is a 71 KiB launcher for Android TV and smart projectors. Preview the phone remote, check compatibility and download the APK for Android 8+."
   },
   "vi": {
     "native": "Tiếng Việt",
@@ -51,7 +57,13 @@
     "share": "Chia sẻ",
     "copied": "Đã sao chép liên kết",
     "screen": "Màn hình chính",
-    "picker": "Chọn ngôn ngữ"
+    "picker": "Chọn ngôn ngữ",
+    "prev": "Ảnh trước",
+    "next": "Ảnh tiếp theo",
+    "close": "Đóng",
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ",
+    "description": "CineDeck là launcher 71 KiB cho Android TV và máy chiếu. Xem thử điều khiển trên điện thoại, kiểm tra tương thích và tải APK cho Android 8 trở lên."
   },
   "zh": {
     "native": "简体中文",
@@ -78,7 +90,13 @@
     "share": "分享",
     "copied": "链接已复制",
     "screen": "主屏幕",
-    "picker": "语言选择"
+    "picker": "语言选择",
+    "prev": "上一张",
+    "next": "下一张",
+    "close": "关闭",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "description": "CineDeck 是一款仅 71 KiB 的 Android TV 和智能投影仪桌面。预览手机遥控器、检查兼容性并下载适用于 Android 8 及以上版本的 APK。"
   },
   "ja": {
     "native": "日本語",
@@ -105,7 +123,13 @@
     "share": "共有",
     "copied": "リンクをコピーしました",
     "screen": "ホーム画面",
-    "picker": "言語選択"
+    "picker": "言語選択",
+    "prev": "前の画像",
+    "next": "次の画像",
+    "close": "閉じる",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小",
+    "description": "CineDeck は Android TV とスマートプロジェクター向けの 71 KiB のランチャーです。スマホリモコンのプレビューと対応環境を確認して、Android 8 以降用の APK をダウンロードできます。"
   },
   "ko": {
     "native": "한국어",
@@ -132,7 +156,13 @@
     "share": "공유",
     "copied": "링크 복사됨",
     "screen": "홈 화면",
-    "picker": "언어 선택"
+    "picker": "언어 선택",
+    "prev": "이전 이미지",
+    "next": "다음 이미지",
+    "close": "닫기",
+    "zoomIn": "확대",
+    "zoomOut": "축소",
+    "description": "CineDeck은 Android TV와 스마트 프로젝터용 71 KiB 런처입니다. 휴대폰 리모컨을 미리 보고 호환성을 확인한 뒤 Android 8 이상용 APK를 다운로드하세요."
   },
   "es": {
     "native": "Español",
@@ -159,7 +189,13 @@
     "share": "Compartir",
     "copied": "Enlace copiado",
     "screen": "Pantalla de inicio",
-    "picker": "Selector de idioma"
+    "picker": "Selector de idioma",
+    "prev": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "close": "Cerrar",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reducir",
+    "description": "CineDeck es un lanzador de 71 KiB para Android TV y proyectores. Prueba la vista previa del mando móvil y descarga el APK para Android 8 o superior."
   },
   "fr": {
     "native": "Français",
@@ -186,7 +222,13 @@
     "share": "Partager",
     "copied": "Lien copié",
     "screen": "Écran d’accueil",
-    "picker": "Choix de la langue"
+    "picker": "Choix de la langue",
+    "prev": "Image précédente",
+    "next": "Image suivante",
+    "close": "Fermer",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire",
+    "description": "CineDeck, un lanceur de 71 Kio pour Android TV et projecteurs. Découvrez la télécommande mobile et téléchargez l’APK pour Android 8 ou plus."
   },
   "de": {
     "native": "Deutsch",
@@ -213,7 +255,13 @@
     "share": "Teilen",
     "copied": "Link kopiert",
     "screen": "Startbildschirm",
-    "picker": "Sprachauswahl"
+    "picker": "Sprachauswahl",
+    "prev": "Vorheriges Bild",
+    "next": "Nächstes Bild",
+    "close": "Schließen",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "description": "CineDeck ist ein 71 KiB kleiner Launcher für Android TV und Projektoren. Sieh dir die Smartphone-Fernbedienung an und lade die APK für Android 8+ herunter."
   },
   "pt": {
     "native": "Português",
@@ -240,7 +288,13 @@
     "share": "Compartilhar",
     "copied": "Link copiado",
     "screen": "Tela inicial",
-    "picker": "Seletor de idioma"
+    "picker": "Seletor de idioma",
+    "prev": "Imagem anterior",
+    "next": "Próxima imagem",
+    "close": "Fechar",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reduzir",
+    "description": "CineDeck é um launcher de 71 KiB para Android TV e projetores. Veja o controle pelo celular, confira a compatibilidade e baixe o APK para Android 8 ou superior."
   },
   "th": {
     "native": "ไทย",
@@ -267,6 +321,12 @@
     "share": "แชร์",
     "copied": "คัดลอกลิงก์แล้ว",
     "screen": "หน้าหลัก",
-    "picker": "เลือกภาษา"
+    "picker": "เลือกภาษา",
+    "prev": "ภาพก่อนหน้า",
+    "next": "ภาพถัดไป",
+    "close": "ปิด",
+    "zoomIn": "ขยาย",
+    "zoomOut": "ย่อ",
+    "description": "CineDeck ลอนเชอร์ขนาด 71 KiB สำหรับ Android TV และโปรเจกเตอร์ ดูตัวอย่างรีโมตบนมือถือ ตรวจสอบความเข้ากันได้ และดาวน์โหลด APK สำหรับ Android 8 ขึ้นไป"
   }
 }

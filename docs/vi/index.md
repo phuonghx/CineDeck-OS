@@ -4,6 +4,10 @@ Phim, ứng dụng và nguồn phát trên cùng một màn hình. Điều khi�
 
 [Tải xuống](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Xem thử](https://phuonghx.github.io/CineDeck-OS/vi/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![Màn hình chính](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## Rạp phim trong tầm tay
 
 Chọn một chế độ để xem giao diện trên điện thoại. Ảnh minh họa không gửi lệnh đến máy chiếu.

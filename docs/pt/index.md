@@ -4,6 +4,10 @@ Filmes, apps e entradas em uma só tela. Controle a sessão pelo celular.
 
 [Baixar](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Prévia](https://phuonghx.github.io/CineDeck-OS/pt/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![Tela inicial](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## Cinema no seu bolso
 
 Explore as três telas do controle. A demonstração usa imagens e não envia comandos.

@@ -4,6 +4,10 @@
 
 [다운로드](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [미리보기](https://phuonghx.github.io/CineDeck-OS/ko/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![홈 화면](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## 손안의 영화관
 
 보기 모드를 선택해 리모컨을 살펴보세요. 이 데모는 스크린샷만 표시하며 명령을 보내지 않습니다.

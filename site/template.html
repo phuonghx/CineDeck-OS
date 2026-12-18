@@ -4,83 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CineDeck OS | $title</title>
-<meta name="description" content="$title · $lead">
+<meta name="description" content="$description">
 <meta name="theme-color" content="#090a14">
 <meta name="author" content="phuonghx">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="$url">
 $alternates
 <link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
-<link rel="sitemap" type="application/xml" href="${base}sitemap.xml">
+<link rel="sitemap" type="application/xml" href="${root}sitemap.xml">
+<meta property="og:locale" content="$ogLocale">
+$ogAlternates
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CineDeck OS">
 <meta property="og:title" content="CineDeck OS | $title">
-<meta property="og:description" content="$lead">
+<meta property="og:description" content="$description">
 <meta property="og:url" content="$url">
 <meta property="og:image" content="${root}assets/share.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="$screen · $remote">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CineDeck OS | $title">
-<meta name="twitter:description" content="$lead">
+<meta name="twitter:description" content="$description">
 <meta name="twitter:image" content="${root}assets/share.png">
 <meta name="twitter:image:alt" content="$screen · $remote">
-<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="alternate" type="text/markdown" href="${url}index.md">
 <link rel="license" href="$repo/blob/main/LICENSE">
 <link rel="help" href="$readme">
-<link rel="service-doc" href="${base}index.md">
+<link rel="service-doc" href="${url}index.md">
 <link rel="service-desc" href="${base}openapi.json">
-<link rel="api-catalog" href="${base}.well-known/api-catalog.json">
-<link rel="ai-catalog" href="${base}.well-known/ai-catalog.json">
+<link rel="api-catalog" href="${root}.well-known/api-catalog.json">
+<link rel="ai-catalog" href="${root}.well-known/ai-catalog.json">
+<link rel="describedby" type="application/json" href="${root}release.json">
+<link rel="describedby" type="application/json" href="${root}.well-known/agent-skills/index.json">
 <link rel="describedby" href="${base}llms.txt">
-<script defer src="${base}discovery.js"></script>
-<link rel="stylesheet" href="${base}style.css">
+<script defer src="${base}$gallery"></script>
+<script defer src="${base}$discovery"></script>
+<link rel="stylesheet" href="${base}$style">
 <script type="application/ld+json">$schema</script>
 </head>
 <body>
 <header>
 <a class="brand" href="./"><img src="${base}assets/icon.svg" width="38" height="38" alt="">Cine<span>Deck</span></a>
 <nav><a href="#preview">$preview</a><a href="#setup">$setup</a>
-<details id="languages"><summary aria-label="$picker">◎ &nbsp;$code ▾</summary><div>$menu</div></details>
+<details id="languages"><summary aria-label="$picker · $code">◎ &nbsp;$code ▾</summary><div>$menu</div></details>
 <a class="git" href="$repo">GitHub ↗</a></nav></header>
 <main>
 <section class="hero">
 <div class="sky"></div>
-<p class="eyebrow">$title</p>
-<h1>Cine<span>Deck</span></h1>
+<h1><span class="eyebrow">$title</span>Cine<span class="accent">Deck</span></h1>
 <p class="lead">$lead</p>
 <div class="actions"><a class="primary" href="$repo/releases/latest">↓ &nbsp; $download</a><a class="secondary" href="#preview">▷ &nbsp; $preview</a></div>
-<div class="theater"><a href="${base}assets/home.png"><img class="tv" src="${base}assets/home.png" width="1920" height="1080" fetchpriority="high" alt="$screen"></a><a href="#preview"><img class="phone" src="${base}assets/${prefix}remote.$ext" width="780" height="1688" alt="$remote"></a></div>
+<div class="theater">
+<a data-slide="home" href="${base}assets/home.png"><img class="tv" src="${base}assets/home-1600.webp"
+    srcset="${base}assets/home-768.webp 768w, ${base}assets/home-1600.webp 1600w"
+    sizes="(max-width:850px) 81vw, min(66vw, 875px)" width="1600" height="900" fetchpriority="high" alt="CineDeck · $screen"></a>
+<a data-slide="remote" href="${base}assets/${prefix}remote.$ext"><img class="phone" src="${base}assets/${prefix}remote$thumb" width="390" height="844" alt="CineDeck · $remote"></a>
+</div>
 </section>
 <div class="metrics"><div><strong>71 KiB</strong>APK</div><div><strong>10</strong>$languages</div><div><strong>Android 8+</strong>API 26+</div><div><strong>Kotlin + Go</strong>CineDeck OS</div></div>
 <section id="preview" class="split">
 <div><p class="eyebrow">01 &nbsp; / &nbsp; $remote</p><h2>$phoneTitle</h2>
 <p>$intro</p>
 <div class="choices">
-<button aria-pressed="true" data-view="remote">$remote <small>$direction</small></button>
-<button aria-pressed="false" data-view="trackpad">$pad <small>$pointer</small></button>
-<button aria-pressed="false" data-view="apps">$system <small>$controls</small></button>
+<button aria-pressed="true" data-view="remote" data-title="$remote" data-full="${base}assets/${prefix}remote.$ext" data-thumb="${base}assets/${prefix}remote$thumb">$remote <small>$direction</small></button>
+<button aria-pressed="false" data-view="trackpad" data-title="$pad" data-full="${base}assets/${prefix}trackpad.$ext" data-thumb="${base}assets/${prefix}trackpad$thumb">$pad <small>$pointer</small></button>
+<button aria-pressed="false" data-view="apps" data-title="$system" data-full="${base}assets/${prefix}apps.$ext" data-thumb="${base}assets/${prefix}apps$thumb">$system <small>$controls</small></button>
 </div></div>
-<div class="stage"><img id="view" class="phone" src="${base}assets/${prefix}remote.$ext" width="780" height="1688" alt="$remote"></div>
+<div class="stage"><a data-slide="remote" href="${base}assets/${prefix}remote.$ext"><img id="view" class="phone" src="${base}assets/${prefix}remote$thumb" loading="lazy" width="390" height="844" alt="$remote"></a></div>
 </section>
-<section class="split reverse"><div><p class="eyebrow">02 &nbsp; / &nbsp; Android TV</p><h2>$focusTitle</h2><p>$focus</p><a href="${base}assets/home.png">$zoom ↗</a></div>
-<a href="${base}assets/languages.png"><img class="tv" src="${base}assets/languages.png" width="1920" height="1080" alt="$picker" loading="lazy"></a></section>
+<section class="split reverse"><div><p class="eyebrow">02 &nbsp; / &nbsp; Android TV</p><h2>$focusTitle</h2><p>$focus</p><a data-slide="home" href="${base}assets/home.png">$zoom ↗</a></div>
+<a data-slide="languages" href="${base}assets/languages.png"><img class="tv" src="${base}assets/languages-960.webp" width="960" height="540" alt="$picker" loading="lazy"></a></section>
 <section id="setup"><p class="eyebrow">03 &nbsp; / &nbsp; $setup</p><h2>$before</h2>
-<details open><summary>CineDeck APK · Android 8+</summary><p>$android</p><a href="$readme">$guide ↗</a></details>
+<details open><summary>CineDeck APK · Android 8+</summary><p>$android</p><a href="$readme">$guide ↗</a> &nbsp; · &nbsp; <a href="$checksums">SHA-256 ↗</a></details>
 <details open><summary>$remote · ARMv7</summary><p>$arm</p><a href="$tailscale">Tailscale · $private ↗</a></details>
-<div class="actions"><a class="primary" href="$repo/releases/tag/v1.0.0">↓ &nbsp; $download v1.0.0</a><button id="share" class="secondary">$share ↗</button></div>
+<div class="actions"><a class="primary" href="$releaseUrl">↓ &nbsp; $download $version</a><button id="share" class="secondary">$share ↗</button></div>
 </section>
 </main>
 <footer><span>© 2026 <a href="https://github.com/phuonghx">phuonghx</a></span><a href="$repo/blob/main/LICENSE">$license ↗</a><a href="index.md">Markdown ↗</a></footer>
+<dialog id="gallery" aria-labelledby="caption">
+  <div class="gallery-bar">
+    <span id="caption" aria-live="polite"></span>
+    <button id="magnify" data-in="$zoomIn" data-out="$zoomOut" aria-label="$zoomIn" aria-pressed="false">+</button>
+    <button id="dismiss" autofocus aria-label="$close">×</button>
+  </div>
+  <div id="canvas"><img id="photo" alt=""></div>
+  <div class="gallery-controls">
+    <button id="prev" aria-label="$prev">←</button>
+    <span id="position"></span>
+    <button id="next" aria-label="$next">→</button>
+  </div>
+</dialog>
 <script>
-const image = document.getElementById('view')
-const options = document.querySelectorAll('[data-view]')
-options.forEach(button => button.addEventListener('click', () => {
-  options.forEach(option => option.setAttribute('aria-pressed', String(option === button)))
-  image.src = '${base}assets/$prefix' + button.dataset.view + '.$ext'
-  image.alt = button.textContent.trim()
-}))
 const menu = document.getElementById('languages')
 document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false })
 document.addEventListener('keydown', e => { if (e.key === 'Escape') menu.open = false })

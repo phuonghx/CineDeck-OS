@@ -4,6 +4,10 @@ Filme, Apps und Eingänge auf einem Bildschirm. Steuere den Filmabend mit deinem
 
 [Download](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Vorschau](https://phuonghx.github.io/CineDeck-OS/de/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![Startbildschirm](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## Kino im Taschenformat
 
 Entdecke die drei Ansichten der Fernbedienung. Die Demo zeigt Screenshots und sendet keine Befehle.

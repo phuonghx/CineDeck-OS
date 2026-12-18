@@ -4,6 +4,10 @@
 
 [下载](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [预览](https://phuonghx.github.io/CineDeck-OS/zh/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![主屏幕](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## 掌上影院
 
 切换视图预览手机遥控器。演示使用截图，不会发送指令。

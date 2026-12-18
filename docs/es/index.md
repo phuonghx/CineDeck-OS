@@ -4,6 +4,10 @@ Películas, apps y entradas en una sola pantalla. Controla la sesión desde el m
 
 [Descargar](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Vista previa](https://phuonghx.github.io/CineDeck-OS/es/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![Pantalla de inicio](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## El cine en tu bolsillo
 
 Explora las tres vistas del mando. La demo usa capturas y no envía órdenes.

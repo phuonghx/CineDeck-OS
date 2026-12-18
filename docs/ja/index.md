@@ -4,6 +4,10 @@
 
 [ダウンロード](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [プレビュー](https://phuonghx.github.io/CineDeck-OS/ja/#preview)
 
+Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+
+![ホーム画面](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
+
 ## 手のひらの映画館
 
 表示を切り替えてスマホの操作画面を確認できます。画像のみで、機器には送信しません。
