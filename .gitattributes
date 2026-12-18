@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.rc text eol=lf
+*.bat text eol=crlf
+launcher/gradlew text eol=lf
+tailscale/start-tailscaled text eol=lf
+*.png binary
+*.jar binary

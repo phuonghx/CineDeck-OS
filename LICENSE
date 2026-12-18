@@ -1,0 +1,77 @@
+CineDeck Non-Commercial Attribution License (v1.0)
+Copyright (c) 2026 phuonghx (https://github.com/phuonghx/CineDeck-OS)
+All rights reserved.
+
+========================================================================
+SUMMARY (NON-BINDING)
+- Personal / Non-Commercial use: ALLOWED if you credit `phuonghx` and
+  link back to https://github.com/phuonghx/CineDeck-OS.
+- Commercial use: NOT ALLOWED without a separate written commercial
+  license negotiated directly with `phuonghx`.
+========================================================================
+
+1. DEFINITIONS
+   - "Licensor" means phuonghx, the copyright holder of this Software.
+   - "Software" means the source code, object code, vector assets,
+     scripts, configurations, and documentation in this repository.
+   - "Non-Commercial Purpose" means personal, private, academic, or
+     hobbyist use that is not intended for or directed toward commercial
+     advantage or monetary compensation (direct or indirect).
+   - "Commercial Use" includes, without limitation:
+       (a) Selling, licensing, or distributing the Software or any
+           derivative work for a fee or commercial advantage;
+       (b) Pre-installing, flashing, or bundling the Software on
+           hardware devices (such as Android TVs, projectors, TV boxes,
+           or media players) for sale, resale, rental, or OEM/ODM
+           distribution;
+       (c) Offering the Software as part of a paid service, paid
+           support package, subscription, ad-supported product, or
+           commercial client deliverable;
+       (d) Using the Software to promote or operate a for-profit
+           business or commercial brand.
+
+2. NON-COMMERCIAL GRANT & MANDATORY ATTRIBUTION
+   Subject to strict compliance with all conditions below, the Licensor
+   hereby grants you a worldwide, royalty-free, non-exclusive,
+   non-transferable license to use, copy, modify, and redistribute the
+   Software solely for Non-Commercial Purposes:
+
+   (a) Mandatory Attribution: Any copy, fork, redistribution, or
+       derivative work (in source or binary form) MUST clearly and
+       prominently credit the Licensor as:
+         "Based on CineDeck by phuonghx (https://github.com/phuonghx/CineDeck-OS)"
+       in the README/documentation, source headers, and any user-facing
+       About/Credits notice.
+   (b) Retain Notices: You must retain this copyright notice and full
+       LICENSE file unchanged in all copies and substantial portions of
+       the Software.
+   (c) Mark Modifications: If you modify the Software, you must clearly
+       indicate what was changed and must not imply that the Licensor
+       endorses your modified version.
+   (d) No Sublicensing to Commercial Terms: You may not relicense the
+       Software or derivative works under terms that permit Commercial
+       Use without the Licensor's prior written consent.
+
+3. COMMERCIAL LICENSING (SEPARATE NEGOTIATION REQUIRED)
+   No rights are granted under this License for any Commercial Use.
+   If you wish to use, embed, bundle, white-label, resell, or otherwise
+   exploit the Software or any derivative work for Commercial Use, you
+   MUST contact the Licensor to negotiate and execute a separate written
+   Commercial License Agreement prior to any such use:
+   - Contact: https://github.com/phuonghx/CineDeck-OS (open an issue or
+     contact phuonghx directly via GitHub).
+
+4. TERMINATION
+   Any use of the Software in violation of Section 2 or Section 3
+   automatically and immediately terminates all rights granted to you
+   under this License.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES, HARDWARE BRICKING, OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.

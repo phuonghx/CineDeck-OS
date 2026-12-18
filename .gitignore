@@ -1,0 +1,30 @@
+# Compiled binaries & APKs
+*.apk
+*.aab
+*.img
+*.img.gz
+*.bin
+*.tgz
+*.tar.gz
+remote/cinedeck-remote-armv7
+tailscale/tailscale
+tailscale/tailscaled
+tailscale/tailscale_*_arm/
+
+# Sensitive device backups, keys & local configs
+*backup*/
+keystore.properties
+*.jks
+*.keystore
+local.properties
+.env
+*.log
+
+# Gradle / Android build artifacts
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
