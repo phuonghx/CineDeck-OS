@@ -1,0 +1,11 @@
+service cinedeck_remote /system/bin/cinedeck-remote -addr :8888 -mdns cinedeck
+    class late_start
+    user root
+    group root input inet
+    setenv GOMEMLIMIT 24MiB
+    setenv GOGC 30
+    seclabel u:r:su:s0
+    disabled
+
+on property:sys.boot_completed=1
+    start cinedeck_remote
