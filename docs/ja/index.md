@@ -1,0 +1,31 @@
+# CineDeck OS · Android TV ランチャーとプロジェクター用リモコン
+
+映画もアプリも入力切替もひとつの画面に。スマホから操作できます。
+
+[ダウンロード](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [プレビュー](https://phuonghx.github.io/CineDeck-OS/ja/#preview)
+
+## 手のひらの映画館
+
+表示を切り替えてスマホの操作画面を確認できます。画像のみで、機器には送信しません。
+
+- **リモコン** — 移動、再生、音量調整
+
+- **タッチパッド** — ポインター移動、文字入力、リンク送信
+
+- **システム** — 入力切替とアプリ起動
+
+## 十字キーで快適に
+
+金色の枠が選択位置です。OK 長押しでアプリを非表示にしたり詳細を確認できます。EN で表示言語を変更できます。
+
+## インストール前に
+
+ランチャーは Android 8 以降で動作し、root は不要です。標準ホームを残してください。統計にはリモコンサービスが必要です。
+
+ARMv7 リモコンには root と対応ファームウェアが必要です。ログイン機能がないため、信頼できるプライベートネットワークでのみ使用してください。
+
+[導入ガイド](https://github.com/phuonghx/CineDeck-OS/blob/main/README.md)
+
+[Tailscale](https://github.com/phuonghx/CineDeck-OS/blob/main/tailscale/README.md)
+
+[非商用利用・要クレジット表記](https://github.com/phuonghx/CineDeck-OS/blob/main/LICENSE) · © phuonghx

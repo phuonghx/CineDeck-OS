@@ -1,0 +1,25 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:phuonghx.github.io:cinedeck:compatibility",
+      "type": "text/markdown",
+      "url": "https://phuonghx.github.io/CineDeck-OS/.well-known/agent-skills/cinedeck-compatibility/SKILL.md",
+      "displayName": "CineDeck compatibility guide",
+      "representativeQueries": [
+        "Can my Android TV run CineDeck?",
+        "Does the launcher require root?"
+      ]
+    },
+    {
+      "identifier": "urn:air:phuonghx.github.io:cinedeck:release",
+      "type": "application/json",
+      "url": "https://phuonghx.github.io/CineDeck-OS/openapi.json",
+      "displayName": "CineDeck public release metadata API",
+      "representativeQueries": [
+        "Where is the latest APK?",
+        "How do I verify a CineDeck download?"
+      ]
+    }
+  ]
+}

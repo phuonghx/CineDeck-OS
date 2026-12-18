@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "cinedeck-compatibility",
+      "type": "skill-md",
+      "description": "Check CineDeck launcher and phone remote requirements.",
+      "url": "/CineDeck-OS/.well-known/agent-skills/cinedeck-compatibility/SKILL.md",
+      "digest": "sha256:caa6ba227180ec6280bbf4b000f2b55a3d782be84d1491df0083aa48c6bf611f"
+    }
+  ]
+}

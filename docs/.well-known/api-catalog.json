@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://phuonghx.github.io/CineDeck-OS/release.json",
+      "service-desc": [
+        {
+          "href": "https://phuonghx.github.io/CineDeck-OS/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://phuonghx.github.io/CineDeck-OS/index.md",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}

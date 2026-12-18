@@ -6,3 +6,7 @@ launcher/gradlew text eol=lf
 tailscale/start-tailscaled text eol=lf
 *.png binary
 *.jar binary
+docs/** text=auto eol=lf
+*.webp binary
+*.png binary
+site/** text=auto eol=lf

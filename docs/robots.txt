@@ -1,0 +1,16 @@
+# CineDeck OS project policy. Standard crawlers consult the host-root file.
+User-agent: *
+Allow: /CineDeck-OS/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Allow: /CineDeck-OS/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+Sitemap: https://phuonghx.github.io/CineDeck-OS/sitemap.xml

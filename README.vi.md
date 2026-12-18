@@ -1,8 +1,8 @@
 # CineDeck OS · Launcher Android TV và điều khiển máy chiếu
 
-[**Tải v1.0.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [Hướng dẫn Tailscale](tailscale/README.vi.md) · [English](README.md) · [Xem demo](https://phuonghx.github.io/CineDeck-OS/) · [Báo cáo thiết bị](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [Giấy phép](LICENSE)
+[**Tải v1.0.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [Hướng dẫn Tailscale](tailscale/README.vi.md) · [English](README.md) · [Xem demo](https://phuonghx.github.io/CineDeck-OS/vi/) · [Báo cáo thiết bị](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [Giấy phép](LICENSE)
 
-[![Màn hình chính và điều khiển trên điện thoại của CineDeck](docs/assets/share.png)](https://phuonghx.github.io/CineDeck-OS/)
+[![Màn hình chính và điều khiển trên điện thoại của CineDeck](docs/assets/share.png)](https://phuonghx.github.io/CineDeck-OS/vi/)
 
 CineDeck đưa nguồn phát, phim và ứng dụng lên cùng một màn hình. Bạn có thể cài riêng launcher như một ứng dụng Android thông thường, giữ nguyên firmware và launcher gốc. Nếu máy chiếu hỗ trợ quyền hệ thống, bạn có thể cài thêm web remote để điều khiển bằng điện thoại.
 

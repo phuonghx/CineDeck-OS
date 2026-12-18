@@ -156,6 +156,8 @@ These are single-device observations. APK size varies with signing and tools. Lo
 
 If CineDeck works on your projector, a GitHub star or a device report helps other owners find it.
 
+[Website build and discovery](site/README.md) · [Release metadata](docs/release.json)
+
 ## License
 
 Copyright © 2026 phuonghx. [CineDeck Non-Commercial Attribution License v1.0](LICENSE). Personal and non-commercial use requires attribution, retention of the license and marking modifications. Commercial use, resale and OEM bundling require a separate written agreement. [Contact the author](https://github.com/phuonghx).

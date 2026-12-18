@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CineDeck OS | $title</title>
+<meta name="description" content="$title · $lead">
+<meta name="theme-color" content="#090a14">
+<meta name="author" content="phuonghx">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="$url">
+$alternates
+<link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
+<link rel="sitemap" type="application/xml" href="${base}sitemap.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CineDeck OS">
+<meta property="og:title" content="CineDeck OS | $title">
+<meta property="og:description" content="$lead">
+<meta property="og:url" content="$url">
+<meta property="og:image" content="${root}assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="$screen · $remote">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CineDeck OS | $title">
+<meta name="twitter:description" content="$lead">
+<meta name="twitter:image" content="${root}assets/share.png">
+<meta name="twitter:image:alt" content="$screen · $remote">
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="license" href="$repo/blob/main/LICENSE">
+<link rel="help" href="$readme">
+<link rel="service-doc" href="${base}index.md">
+<link rel="service-desc" href="${base}openapi.json">
+<link rel="api-catalog" href="${base}.well-known/api-catalog.json">
+<link rel="ai-catalog" href="${base}.well-known/ai-catalog.json">
+<link rel="describedby" href="${base}llms.txt">
+<script defer src="${base}discovery.js"></script>
+<link rel="stylesheet" href="${base}style.css">
+<script type="application/ld+json">$schema</script>
+</head>
+<body>
+<header>
+<a class="brand" href="./"><img src="${base}assets/icon.svg" width="38" height="38" alt="">Cine<span>Deck</span></a>
+<nav><a href="#preview">$preview</a><a href="#setup">$setup</a>
+<details id="languages"><summary aria-label="$picker">◎ &nbsp;$code ▾</summary><div>$menu</div></details>
+<a class="git" href="$repo">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div class="sky"></div>
+<p class="eyebrow">$title</p>
+<h1>Cine<span>Deck</span></h1>
+<p class="lead">$lead</p>
+<div class="actions"><a class="primary" href="$repo/releases/latest">↓ &nbsp; $download</a><a class="secondary" href="#preview">▷ &nbsp; $preview</a></div>
+<div class="theater"><a href="${base}assets/home.png"><img class="tv" src="${base}assets/home.png" width="1920" height="1080" fetchpriority="high" alt="$screen"></a><a href="#preview"><img class="phone" src="${base}assets/${prefix}remote.$ext" width="780" height="1688" alt="$remote"></a></div>
+</section>
+<div class="metrics"><div><strong>71 KiB</strong>APK</div><div><strong>10</strong>$languages</div><div><strong>Android 8+</strong>API 26+</div><div><strong>Kotlin + Go</strong>CineDeck OS</div></div>
+<section id="preview" class="split">
+<div><p class="eyebrow">01 &nbsp; / &nbsp; $remote</p><h2>$phoneTitle</h2>
+<p>$intro</p>
+<div class="choices">
+<button aria-pressed="true" data-view="remote">$remote <small>$direction</small></button>
+<button aria-pressed="false" data-view="trackpad">$pad <small>$pointer</small></button>
+<button aria-pressed="false" data-view="apps">$system <small>$controls</small></button>
+</div></div>
+<div class="stage"><img id="view" class="phone" src="${base}assets/${prefix}remote.$ext" width="780" height="1688" alt="$remote"></div>
+</section>
+<section class="split reverse"><div><p class="eyebrow">02 &nbsp; / &nbsp; Android TV</p><h2>$focusTitle</h2><p>$focus</p><a href="${base}assets/home.png">$zoom ↗</a></div>
+<a href="${base}assets/languages.png"><img class="tv" src="${base}assets/languages.png" width="1920" height="1080" alt="$picker" loading="lazy"></a></section>
+<section id="setup"><p class="eyebrow">03 &nbsp; / &nbsp; $setup</p><h2>$before</h2>
+<details open><summary>CineDeck APK · Android 8+</summary><p>$android</p><a href="$readme">$guide ↗</a></details>
+<details open><summary>$remote · ARMv7</summary><p>$arm</p><a href="$tailscale">Tailscale · $private ↗</a></details>
+<div class="actions"><a class="primary" href="$repo/releases/tag/v1.0.0">↓ &nbsp; $download v1.0.0</a><button id="share" class="secondary">$share ↗</button></div>
+</section>
+</main>
+<footer><span>© 2026 <a href="https://github.com/phuonghx">phuonghx</a></span><a href="$repo/blob/main/LICENSE">$license ↗</a><a href="index.md">Markdown ↗</a></footer>
+<script>
+const image = document.getElementById('view')
+const options = document.querySelectorAll('[data-view]')
+options.forEach(button => button.addEventListener('click', () => {
+  options.forEach(option => option.setAttribute('aria-pressed', String(option === button)))
+  image.src = '${base}assets/$prefix' + button.dataset.view + '.$ext'
+  image.alt = button.textContent.trim()
+}))
+const menu = document.getElementById('languages')
+document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false })
+document.addEventListener('keydown', e => { if (e.key === 'Escape') menu.open = false })
+const share = document.getElementById('share')
+share.onclick = async () => {
+  const url = document.querySelector('link[rel=canonical]').href
+  try {
+    if (navigator.share) return await navigator.share({ title: document.title, url })
+    await navigator.clipboard.writeText(url)
+    share.textContent = '$copied'
+  } catch (error) {
+    if (error.name !== 'AbortError') window.prompt('$share',url)
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# CineDeck OS · Android TV launcher & projector remote
+
+Your movies, apps and inputs on one screen. Control the show from your phone.
+
+[Download](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Preview](https://phuonghx.github.io/CineDeck-OS/#preview)
+
+## A cinema in your pocket
+
+Pick a view to explore the phone remote. This demo uses screenshots and sends no commands.
+
+- **Remote** — Navigate, play and adjust volume
+
+- **Trackpad** — Move, type and send links
+
+- **System** — Switch inputs and launch apps
+
+## Made for the D-pad
+
+Follow the gold outline. Hold OK to hide an app or see its details. Select EN to change language without changing Android.
+
+## Before you install
+
+The launcher works without root on Android 8 or later. Keep your original Home app installed. Live stats need the optional remote.
+
+The ARMv7 remote needs root and compatible firmware. It has no built-in login. Keep it on a trusted private network.
+
+[Installation guide](https://github.com/phuonghx/CineDeck-OS/blob/main/README.md)
+
+[Tailscale](https://github.com/phuonghx/CineDeck-OS/blob/main/tailscale/README.md)
+
+[Non-commercial use with attribution](https://github.com/phuonghx/CineDeck-OS/blob/main/LICENSE) · © phuonghx

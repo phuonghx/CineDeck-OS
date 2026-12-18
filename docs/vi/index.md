@@ -1,0 +1,31 @@
+# CineDeck OS · Launcher Android TV và điều khiển máy chiếu
+
+Phim, ứng dụng và nguồn phát trên cùng một màn hình. Điều khiển ngay từ điện thoại.
+
+[Tải xuống](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Xem thử](https://phuonghx.github.io/CineDeck-OS/vi/#preview)
+
+## Rạp phim trong tầm tay
+
+Chọn một chế độ để xem giao diện trên điện thoại. Ảnh minh họa không gửi lệnh đến máy chiếu.
+
+- **Điều khiển** — Điều hướng, phát phim và chỉnh âm lượng
+
+- **Bàn di** — Di chuột, nhập chữ và gửi liên kết
+
+- **Hệ thống** — Chuyển nguồn phát và mở ứng dụng
+
+## Chỉ cần phím điều hướng
+
+Di chuyển theo viền vàng. Giữ OK để ẩn hoặc xem thông tin ứng dụng. Chọn EN để đổi ngôn ngữ riêng cho CineDeck.
+
+## Trước khi cài đặt
+
+Launcher chạy từ Android 8 và không cần root. Hãy giữ lại launcher gốc. Để xem nhiệt độ và RAM, cần cài thêm dịch vụ remote.
+
+Remote ARMv7 cần quyền root và firmware phù hợp. Dịch vụ chưa có đăng nhập, chỉ dùng trên mạng riêng đáng tin cậy.
+
+[Hướng dẫn cài đặt](https://github.com/phuonghx/CineDeck-OS/blob/main/README.vi.md)
+
+[Tailscale](https://github.com/phuonghx/CineDeck-OS/blob/main/tailscale/README.vi.md)
+
+[Phi thương mại, yêu cầu ghi nguồn](https://github.com/phuonghx/CineDeck-OS/blob/main/LICENSE) · © phuonghx

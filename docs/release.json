@@ -1,0 +1,43 @@
+{
+  "version": "v1.0.0",
+  "release": "https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0",
+  "languages": [
+    "en",
+    "vi",
+    "zh",
+    "ja",
+    "ko",
+    "es",
+    "fr",
+    "de",
+    "pt",
+    "th"
+  ],
+  "assets": [
+    {
+      "name": "cinedeck-remote-v1.0.0-linux-armv7",
+      "sha256": "45b9e7c0e0392f5c70edc1e7fda6c4f44297df930216a3edf813da1a561e4f4f",
+      "url": "https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/cinedeck-remote-v1.0.0-linux-armv7"
+    },
+    {
+      "name": "CineDeck-v1.0.0.apk",
+      "sha256": "f8191b505191edbd8636faee10941535d6040c777f9a131b8864982c09349622",
+      "url": "https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/CineDeck-v1.0.0.apk"
+    },
+    {
+      "name": "cinedeck_remote.rc",
+      "sha256": "91c5e178e9a0870190d150161244a22b79da00229221206fa1471ee6f487c830",
+      "url": "https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/cinedeck_remote.rc"
+    },
+    {
+      "name": "LICENSE.txt",
+      "sha256": "60176f44d91da5ca9653a33d17e5755f537fb0c6a613bb73dfd4b82f2a401372",
+      "url": "https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/LICENSE.txt"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "b4767cd461d926fa7337f33a5b13ae345995949f9e8b2784a6969e02f143182f",
+      "url": "https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt"
+    }
+  ]
+}
