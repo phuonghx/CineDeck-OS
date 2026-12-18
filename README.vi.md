@@ -1,6 +1,6 @@
 # CineDeck OS · Launcher Android TV và điều khiển máy chiếu
 
-[English](README.md) · [Xem demo](https://phuonghx.github.io/CineDeck-OS/) · [Báo cáo thiết bị](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [Giấy phép](LICENSE)
+[**Tải v1.0.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [Hướng dẫn Tailscale](tailscale/README.vi.md) · [English](README.md) · [Xem demo](https://phuonghx.github.io/CineDeck-OS/) · [Báo cáo thiết bị](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [Giấy phép](LICENSE)
 
 [![Màn hình chính và điều khiển trên điện thoại của CineDeck](docs/assets/share.png)](https://phuonghx.github.io/CineDeck-OS/)
 
@@ -24,7 +24,11 @@ Launcher tự tìm ứng dụng đã cài. Web remote dùng [danh sách phím t�
 
 ## Cài thử launcher
 
-Cần Git, JDK 24, Android SDK Platform 36, Build Tools 36.0.0 và Platform Tools. Đặt biến môi trường `ANDROID_HOME` đến Android SDK, thêm `adb` vào PATH. Nếu đã có `launcher/local.properties`, hãy kiểm tra đường dẫn SDK trong đó.
+Nếu tự build từ mã nguồn, cần Git, JDK 24, Android SDK Platform 36, Build Tools 36.0.0 và Platform Tools. Đặt biến môi trường `ANDROID_HOME` đến Android SDK, thêm `adb` vào PATH. Nếu đã có `launcher/local.properties`, hãy kiểm tra đường dẫn SDK trong đó.
+
+### Dùng bản dựng sẵn
+
+Tải [CineDeck-v1.0.0.apk](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/CineDeck-v1.0.0.apk) và [SHA256SUMS.txt](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt). Đối chiếu mã SHA-256 bằng `Get-FileHash CineDeck-v1.0.0.apk` trên PowerShell. Bản dùng cá nhân này ký bằng chứng chỉ phát triển. Chuyển thẳng đến bước 2 và thay đường dẫn APK bằng tệp vừa tải. Không bắt buộc cài remote.
 
 ### 1. Tải mã và build
 

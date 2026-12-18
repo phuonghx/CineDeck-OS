@@ -1,6 +1,6 @@
 # CineDeck OS · Android TV launcher & projector web remote
 
-[**Interactive preview**](https://phuonghx.github.io/CineDeck-OS/) · [Tiếng Việt](README.vi.md) · [Quick start](#quick-start) · [Device reports](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [License](LICENSE)
+[**Download v1.0.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [Private access with Tailscale](tailscale/README.md) · [**Interactive preview**](https://phuonghx.github.io/CineDeck-OS/) · [Tiếng Việt](README.vi.md) · [Quick start](#quick-start) · [Device reports](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [License](LICENSE)
 
 [![CineDeck Android TV launcher running on a Beecube projector alongside its mobile web remote](docs/assets/share.png)](https://phuonghx.github.io/CineDeck-OS/)
 
@@ -40,9 +40,13 @@ English · Tiếng Việt · 简体中文 · 日本語 · 한국어 · Español 
 
 ## Quick start
 
+### Install the prebuilt APK
+
+Download [CineDeck-v1.0.0.apk](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/CineDeck-v1.0.0.apk) and [SHA256SUMS.txt](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt). Compare the APK hash using `Get-FileHash CineDeck-v1.0.0.apk` or `sha256sum CineDeck-v1.0.0.apk`. This personal-use build is signed with a development certificate. Follow step 2 below, replacing the APK path with the downloaded file. The remote binary is optional.
+
 ### 1. Build the launcher
 
-Install Git, a JDK (tested with JDK 24), Android SDK Platform 36, Build Tools 36.0.0 and Platform Tools. Set `ANDROID_HOME` to the SDK directory and put `adb` on your PATH. Gradle also reads `launcher/local.properties` if present. Run from the repository root unless a step changes folders.
+To build from source, install Git, a JDK (tested with JDK 24), Android SDK Platform 36, Build Tools 36.0.0 and Platform Tools. Set `ANDROID_HOME` to the SDK directory and put `adb` on your PATH. Gradle also reads `launcher/local.properties` if present. Run from the repository root unless a step changes folders.
 
 ```sh
 git clone https://github.com/phuonghx/CineDeck-OS.git
