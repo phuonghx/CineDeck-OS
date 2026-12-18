@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CineDeck OS | Lightweight Android TV Launcher &amp; Projector Remote</title>
+<meta name="description" content="Explore CineDeck, a 71 KiB Android TV launcher and phone web remote tested on a 1 GB projector. Preview the controls, check compatibility and build from source.">
+<meta name="theme-color" content="#101116">
+<meta name="author" content="phuonghx">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://phuonghx.github.io/CineDeck-OS/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CineDeck OS">
+<meta property="og:title" content="CineDeck | A lighter home screen for your projector">
+<meta property="og:description" content="A 71 KiB Android TV launcher, a phone remote and 10 languages. See it running on a 1 GB Beecube X2 Max.">
+<meta property="og:url" content="https://phuonghx.github.io/CineDeck-OS/">
+<meta property="og:image" content="https://phuonghx.github.io/CineDeck-OS/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CineDeck projector home screen alongside the mobile web remote">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CineDeck OS for Android TV and projectors">
+<meta name="twitter:description" content="A lightweight Kotlin launcher and Go web remote, tested on a 1 GB projector.">
+<meta name="twitter:image" content="https://phuonghx.github.io/CineDeck-OS/assets/share.png">
+<meta name="twitter:image:alt" content="CineDeck home screen and phone remote">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"CineDeck OS","url":"https://phuonghx.github.io/CineDeck-OS/","codeRepository":"https://github.com/phuonghx/CineDeck-OS","programmingLanguage":["Kotlin","Go","JavaScript"],"description":"Lightweight Android TV launcher and optional web remote for smart projectors.","author":{"@type":"Person","name":"phuonghx","url":"https://github.com/phuonghx"},"license":"https://github.com/phuonghx/CineDeck-OS/blob/main/LICENSE","image":"https://phuonghx.github.io/CineDeck-OS/assets/share.png","targetProduct":{"@type":"SoftwareApplication","name":"CineDeck","operatingSystem":"Android 8.0+","applicationCategory":"UtilitiesApplication","inLanguage":["en","vi","zh","ja","ko","es","fr","de","pt","th"],"screenshot":"https://phuonghx.github.io/CineDeck-OS/assets/home.png"}}
+</script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="assets/icon.svg" width="38" height="38" alt="">Cine<span>Deck</span></a>
+<nav><a href="#preview">Preview</a><a href="#setup">Setup</a><a href="https://github.com/phuonghx/CineDeck-OS/blob/main/README.vi.md" lang="vi">Tiếng Việt</a><a class="git" href="https://github.com/phuonghx/CineDeck-OS">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">Android TV &nbsp; / &nbsp; Smart projectors</p>
+<h1>A lighter home<br>for <em>movie night.</em></h1>
+<p>CineDeck puts your inputs, movies and apps on one screen. Navigate with the TV remote or turn your phone into a trackpad.</p>
+<div class="actions"><a class="primary" href="#preview">Explore the remote ↓</a><a href="https://github.com/phuonghx/CineDeck-OS#quick-start">Build guide ↗</a></div></div>
+<div class="theater"><img class="tv" src="assets/home.png" width="1920" height="1080" fetchpriority="high" alt="CineDeck Android TV launcher with three app groups, temperature and free RAM"><img class="phone" src="assets/remote.png" width="780" height="1688" alt="CineDeck phone remote with D-pad, playback and volume"></div>
+</section>
+<div class="metrics"><div><strong>71 KiB</strong>Launcher APK</div><div><strong>1 GB</strong>Test device RAM</div><div><strong>10</strong>Languages</div><div><strong>Android 8+</strong>Minimum Android version</div></div>
+<section id="preview" class="split">
+<div><p class="eyebrow">01 &nbsp; / &nbsp; Web remote</p><h2>One less remote<br>on the sofa.</h2>
+<p>Switch between three screenshots from a real projector. This preview never sends commands to a device.</p>
+<div class="choices">
+<button aria-pressed="true" data-view="remote">Remote <small>Move, play, adjust volume and focus</small></button>
+<button aria-pressed="false" data-view="trackpad">Trackpad <small>Move the pointer, type and send links</small></button>
+<button aria-pressed="false" data-view="apps">System <small>Switch inputs, open apps and set a timer</small></button>
+</div></div>
+<div class="stage"><img id="view" class="phone" src="assets/remote.png" width="780" height="1688" alt="Remote preview"></div>
+</section>
+<section class="split reverse"><div><p class="eyebrow">02 &nbsp; / &nbsp; Launcher</p><h2>Made for the<br>direction pad.</h2><p>A gold outline shows where you are. Hold OK to hide an app or open its details. Select EN to change languages without changing Android settings.</p><a href="assets/home.png">View full-size home screen ↗</a></div>
+<a href="assets/languages.png"><img class="tv" src="assets/languages.png" width="1920" height="1080" alt="CineDeck language picker with ten native language names" loading="lazy"></a></section>
+<section id="setup"><p class="eyebrow">03 &nbsp; / &nbsp; Get started</p><h2>Will it work on my projector?</h2>
+<p>Tested on a Beecube X2 Max with Android 9, 1 GB of RAM and an ARMv7 processor. Hardware controls vary by firmware.</p>
+<details open><summary>Can I try just the launcher?</summary><p>Yes. Build the APK with JDK 24 and Android SDK 36, then install it with ADB. Open CineDeck before changing your default Home app. No root access is needed for the launcher. Live stats require the remote service.</p></details>
+<details><summary>What does the web remote need?</summary><p>The optional Go service needs privileged access to compatible input devices. It has no built-in sign-in and can control power and capture the screen. Use an isolated, trusted network. Never expose port 8888 or ADB to the public internet.</p></details>
+<details><summary>Can I use it in a commercial product?</summary><p>Personal and non-commercial use requires attribution. Commercial distribution or bundling requires a separate written license from phuonghx. <a href="https://github.com/phuonghx/CineDeck-OS/blob/main/LICENSE">Read the license ↗</a></p></details>
+<div class="actions"><a class="primary" href="https://github.com/phuonghx/CineDeck-OS#quick-start">Build CineDeck ↗</a><a href="https://github.com/phuonghx/CineDeck-OS/issues/new">Report device compatibility ↗</a></div>
+</section>
+</main>
+<footer><span>© 2026 <a href="https://github.com/phuonghx">phuonghx</a> · CineDeck OS</span><a href="https://github.com/phuonghx/CineDeck-OS">Star on GitHub ↗</a></footer>
+<script>
+const image = document.getElementById('view')
+const options = document.querySelectorAll('[data-view]')
+options.forEach(button => button.addEventListener('click', () => {
+  options.forEach(option => option.setAttribute('aria-pressed', String(option === button)))
+  image.src = 'assets/' + button.dataset.view + '.png'
+  image.alt = button.textContent.trim() + ' preview'
+}))
+</script>
+</body>
+</html>
