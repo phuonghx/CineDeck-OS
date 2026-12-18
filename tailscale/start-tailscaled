@@ -1,0 +1,13 @@
+#!/system/bin/sh
+export SSL_CERT_DIR=/system/etc/security/cacerts
+export HOME=/data/local/tailscale
+export TMPDIR=/data/local/tailscale/tmp
+export GOMEMLIMIT=32MiB
+export GOGC=20
+
+mkdir -p /data/local/tailscale/state /data/local/tailscale/tmp
+
+exec /system/bin/tailscaled \
+  --tun=userspace-networking \
+  --statedir=/data/local/tailscale/state \
+  --socket=/data/local/tailscale/tailscaled.sock
