@@ -37,7 +37,8 @@ var quickApps = []AppEntry{
 	{ID: "launcher", Group: "proj", Name: "CineDeck Home", Icon: "home", Color: "#fbbf24", Package: "dev.cinedeck.os", Activity: "dev.cinedeck.os.MainActivity"},
 
 	// Group 2: Xem phim & Giải trí
-	{ID: "youtube", Group: "media", Name: "SmartTube Next", Icon: "play", Color: "#ef4444", Package: "com.teamsmart.videomanager.tv", Activity: "com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity"},
+	{ID: "youtube", Group: "media", Name: "SmartTube", Icon: "play", Color: "#ef4444", Package: "org.smarttube.stable", Activity: "com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity"},
+	{ID: "tizentube", Group: "media", Name: "TizenTube", Icon: "play", Color: "#14b8a6", Package: "io.gh.reisxd.tizentube.cobalt", Activity: "dev.cobalt.app.MainActivity"},
 	{ID: "netflix", Group: "media", Name: "Netflix", Icon: "spark", Color: "#e50914", Package: "com.netflix.mediaclient"},
 	{ID: "vtvgo", Group: "media", Name: "VTVgo TV", Icon: "tv", Color: "#3b82f6", Package: "vn.vtv.vtvgotv"},
 	{ID: "monstertv", Group: "media", Name: "Monster TV", Icon: "film", Color: "#22c55e", Package: "com.quang.monstertv", Activity: "com.quang.monstertv.MainActivity"},

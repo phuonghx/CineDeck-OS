@@ -34,7 +34,8 @@ internal object AppCatalog {
     )
 
     private val ENTERTAINMENT_PRIORITY = listOf(
-        "com.teamsmart.videomanager.tv",
+        "org.smarttube.stable",
+        "io.gh.reisxd.tizentube.cobalt",
         "com.google.android.youtube.tv",
         "com.netflix.mediaclient",
         "vn.vtv.vtvgotv",
