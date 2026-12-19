@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,interactive-widget=resizes-content">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#06070a">
@@ -576,6 +576,35 @@
     }
     input::placeholder { color: var(--text-3); }
 
+    #tab-keys [hidden] { display: none; }
+    #tab-keys input { font-size: 16px; }
+    #tab-keys .field-row button { padding: 0 14px; }
+    #padModes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    #padModes button { height: 42px; }
+    #padModes [aria-pressed=true] { color: var(--accent-2); background: var(--accent-soft); border-color: var(--accent-ring); }
+    #padModes button:disabled { opacity: .45; }
+    #tab-keys button:disabled { opacity: .55; }
+    .composer { gap: 6px; padding-inline: 10px; }
+    .composer .mod-head { margin: 0 4px 5px; }
+    .composer .field-row { margin-bottom: 6px; }
+    #keyRows { display: grid; gap: 6px; }
+    .key-row { display: flex; gap: 4px; }
+    .key-row button { flex: 1; min-width: 0; height: 42px; border-radius: 9px; font-size: 16px; }
+    .key-row .wide { flex: 1.55; color: var(--accent-2); font-size: 19px; }
+    .key-row [aria-pressed=true], #submitText { color: var(--accent-2); background: var(--accent-soft); border-color: var(--accent-ring); }
+    #space { flex: 2.4; }
+    #submitText { flex: 1.5; }
+    #symbols, #space, #submitText, .tv-tools button { font-size: 12px; }
+    #latinize, .tv-tools button { min-height: 40px; }
+    #latinize { color: var(--accent-2); }
+    #keyPreview { width: 100%; border-radius: 10px; }
+    .dock span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    @media (max-width: 359px) {
+      .app { padding-inline: 8px; }
+      .key-row { gap: 3px; }
+      .dock button span { font-size: 9px; }
+    }
+
     /* Apps Grid & Groups */
     .apps-groups {
       display: flex;
@@ -717,8 +746,8 @@
     /* Floating Glass Bottom Dock */
     .dock {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 2px;
       padding: 6px;
       background: rgba(16, 19, 27, 0.92);
       backdrop-filter: blur(18px);
@@ -966,13 +995,17 @@
       </div>
     </section>
 
-    <!-- TAB 2: TRACKPAD & KEYBOARD -->
+    <!-- TAB 2: TRACKPAD -->
     <section class="tab-pane" id="tab-pad">
+      <div class="grid-2" id="padModes">
+        <button id="pointerMode" onclick="setPadMode(false)" data-i18n="pad">Trackpad</button>
+        <button id="navMode" onclick="setPadMode(true)">D-pad</button>
+      </div>
       <div class="pad-shell">
         <div class="trackpad" id="trackpad">
           <div class="touch-glow" id="touchGlow"></div>
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.45"><path d="M5 3l14 9-7 1.5L9.5 21 5 3z"/></svg>
-          <span data-i18n="padHelp">Swipe to move • Tap to click • Two fingers for right-click</span>
+          <span id="padHint" data-i18n="padHelp">Swipe to move • Tap to click • Two fingers for right-click</span>
         </div>
         <div class="scroll-rail" id="scrollStrip">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m18 15-6-6-6 6"/></svg>
@@ -982,25 +1015,40 @@
       </div>
 
       <div class="grid-3">
-        <button style="height:44px" onclick="wsSend({t:'mc',btn:'left'})" data-i18n="leftClick">Left click</button>
-        <button style="height:44px" onclick="wsSend({t:'mc',btn:'right'})" data-i18n="rightClick">Right click</button>
+        <button style="height:44px" id="padLeft" onclick="padClick(false)" data-i18n="leftClick">Left click</button>
+        <button style="height:44px" id="padRight" onclick="padClick(true)" data-i18n="rightClick">Right click</button>
         <button style="height:44px" data-key="back" data-i18n="back">Back</button>
       </div>
 
-      <div class="module">
+    </section>
+
+    <section class="tab-pane" id="tab-keys">
+      <div class="module composer">
         <div class="mod-head">
           <span data-i18n="keyboard">Keyboard</span>
           <span class="mod-val" data-i18n="ascii">ASCII only</span>
         </div>
         <div class="field-row">
-          <input type="text" id="textInput" placeholder="Search movies, YouTube…" autocomplete="off">
-          <button class="btn-accent" style="padding:0 16px" onclick="sendText(true)" data-i18n="send">Send</button>
+          <input type="text" id="textInput" maxlength="2048" enterkeyhint="search" autocapitalize="off" autocomplete="off" spellcheck="false">
+          <button class="btn-accent" id="sendText" data-i18n="send">Send</button>
         </div>
-        <div class="grid-3">
-          <button style="height:38px;font-size:12px" onclick="sendText(false)" data-i18n="paste">Paste</button>
-          <button style="height:38px;font-size:12px" data-key="del" data-i18n="deleteKey">Delete</button>
-          <button style="height:38px;font-size:12px" data-key="enter">Enter</button>
+        <button hidden id="latinize" data-i18n="latinize">Remove accents</button>
+        <div id="keyRows"></div>
+        <div class="key-row">
+          <button id="symbols">123</button>
+          <button id="space" data-i18n="space">Space</button>
+          <button id="submitText">Enter ↵</button>
         </div>
+      </div>
+
+      <div class="module">
+        <div class="mod-head"><span data-i18n="project">Send to projector</span><span class="mod-val">TV</span></div>
+        <div class="grid-3 tv-tools">
+          <button data-edit="del">⌫ <span data-i18n="deleteKey">Delete</span></button>
+          <button data-edit="space" data-i18n="space">Space</button>
+          <button id="previewBtn" aria-controls="keyPreview" data-i18n="capture">Capture</button>
+        </div>
+        <img hidden id="keyPreview" alt="TV">
       </div>
 
       <div class="module">
@@ -1009,13 +1057,13 @@
           <span class="mod-val" data-i18n="project">Send to projector</span>
         </div>
         <div class="field-row">
-          <input type="url" id="urlInput" placeholder="https://youtu.be/..." autocomplete="off">
-          <button class="btn-accent" style="padding:0 16px" onclick="sendURL()" data-i18n="open">Open</button>
+          <input type="url" id="urlInput" enterkeyhint="go" placeholder="https://youtu.be/..." autocomplete="off">
+          <button class="btn-accent" style="padding:0 16px" id="sendURL" data-i18n="open">Open</button>
         </div>
       </div>
     </section>
 
-    <!-- TAB 3: APPS & SYSTEM -->
+    <!-- TAB 4: APPS & SYSTEM -->
     <section class="tab-pane" id="tab-apps">
       <!-- Input Switcher -->
       <div class="module">
@@ -1126,6 +1174,10 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15h18M12 15v5"/></svg>
       <span data-i18n="pad">Trackpad</span>
     </button>
+    <button id="keyboardTab" onclick="switchTab('keys', this)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M9 15h6"/></svg>
+      <span data-i18n="keys">Keyboard</span>
+    </button>
     <button onclick="switchTab('apps', this)">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
       <span data-i18n="system">System</span>
@@ -1165,7 +1217,7 @@ picker.onchange = () => {
   loadApps();
   pollStats();
 };
-let ws = null;
+let ws = null, padNavigation = false;
 let volTimer = null;
 let liveCapTimer = null;
 let serviceBusy = false;
@@ -1230,13 +1282,22 @@ function switchTab(name, btn) {
   document.querySelectorAll('.dock button').forEach(b => b.classList.remove('active'));
   $('tab-' + name).classList.add('active');
   btn.classList.add('active');
+  document.querySelector('.main').scrollTop = 0;
+  if (name !== 'keys') $('keyPreview').hidden = true;
   if (name !== 'apps' && liveCapTimer) toggleLiveScreen();
 }
 
 function connectWS() {
   const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
   ws = new WebSocket(`${proto}//${location.host}/ws`);
-  ws.onopen = () => $('wsDot').classList.add('on');
+  ws.onopen = () => { $('pointerMode').disabled = false; setPadMode(false); $('wsDot').classList.add('on'); };
+  ws.onmessage = event => {
+    const message = JSON.parse(event.data);
+    if (message.t === 'navigation') {
+      $('pointerMode').disabled = message.dpad;
+      setPadMode(message.dpad);
+    }
+  };
   ws.onclose = () => {
     $('wsDot').classList.remove('on');
     setTimeout(connectWS, 1200);
@@ -1310,6 +1371,21 @@ $('volSlider').addEventListener('input', (e) => {
 });
 paintSlider($('volSlider'));
 
+function setPadMode(nav) {
+  padNavigation = nav;
+  $('pointerMode').setAttribute('aria-pressed', String(!nav));
+  $('navMode').setAttribute('aria-pressed', String(nav));
+  $('padHint').dataset.i18n = nav ? 'navHint' : 'padHelp';
+  $('padLeft').dataset.i18n = nav ? 'okKey' : 'leftClick';
+  $('padRight').dataset.i18n = nav ? 'menu' : 'rightClick';
+  for (const id of ['padHint','padLeft','padRight']) $(id).textContent = t($(id).dataset.i18n);
+}
+
+function padClick(right) {
+  if (padNavigation) pressKey(right ? 'menu' : 'ok');
+  else wsSend({t:'mc', btn:right ? 'right' : 'left'});
+}
+
 // Precision Trackpad with Touch Glow
 (() => {
   const pad = $('trackpad');
@@ -1346,6 +1422,14 @@ paintSlider($('volSlider'));
     lastX = t.clientX; lastY = t.clientY;
     moved += Math.abs(rx) + Math.abs(ry);
     accX += rx; accY += ry;
+    if (padNavigation) {
+      if (Math.max(Math.abs(accX), Math.abs(accY)) >= 95) {
+        pressKey(Math.abs(accX) > Math.abs(accY)
+          ? (accX > 0 ? 'right' : 'left') : (accY > 0 ? 'down' : 'up'));
+        accX = accY = 0;
+      }
+      return;
+    }
     const dx = Math.trunc(accX), dy = Math.trunc(accY);
     if (dx !== 0 || dy !== 0) {
       accX -= dx; accY -= dy;
@@ -1360,7 +1444,7 @@ paintSlider($('volSlider'));
     const dt = Date.now() - startT;
     if (moved < 12 && dt < 260) {
       haptic(14);
-      wsSend({ t: 'mc', btn: maxTouches >= 2 ? 'right' : 'left' });
+      padClick(maxTouches >= 2);
     }
     maxTouches = 0;
   }, { passive: false });
@@ -1376,39 +1460,11 @@ paintSlider($('volSlider'));
     if (Math.abs(accS) >= 22) {
       const step = accS > 0 ? 1 : -1;
       accS = 0;
-      wsSend({ t: 'ms', dy: step });
+      if (padNavigation) pressKey(step > 0 ? 'up' : 'down');
+      else wsSend({ t: 'ms', dy: step });
     }
   }, { passive: false });
 })();
-
-async function sendText(submit) {
-  const inp = $('textInput');
-  const text = inp.value;
-  if (!text && !submit) return;
-  haptic(12);
-  const res = await fetch('/api/text', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text, submit })
-  }).then(r => r.json()).catch(() => ({ ok: false }));
-  if (res.ok) { inp.value = ''; showToast(t('sent')); }
-  else showToast(t('error'));
-}
-$('textInput').addEventListener('keydown', e => { if (e.key === 'Enter') sendText(true); });
-
-async function sendURL() {
-  const inp = $('urlInput');
-  const url = inp.value.trim();
-  if (!url) return;
-  haptic(14);
-  const res = await fetch('/api/url', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ url })
-  }).then(r => r.json()).catch(() => ({ ok: false }));
-  if (res.ok) { inp.value = ''; showToast(t('sent')); }
-  else showToast(t('error'));
-}
 
 async function loadApps() {
   const apps = await fetch('/api/apps').then(r => r.json()).catch(() => []);
@@ -1597,5 +1653,6 @@ document.addEventListener('visibilitychange', () => {
   if (!document.hidden) pollStats();
 });
 </script>
+<script src="/keyboard.js"></script>
 </body>
 </html>

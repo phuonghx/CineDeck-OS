@@ -56,6 +56,12 @@ func main() {
 			return
 		}
 		defer ws.Close()
+		ic.mouseMu.Lock()
+		_, mouseErr := ic.ensureMouseFd()
+		ic.mouseMu.Unlock()
+		if mouseErr != nil {
+			_ = ws.WriteText([]byte(`{"t":"navigation","dpad":true}`))
+		}
 		// A dropped connection must not leave focus, volume or direction keys held.
 		held := make(map[uint16]bool)
 		defer func() {
@@ -75,9 +81,7 @@ func main() {
 			}
 			switch m.Type {
 			case "k": // single key press
-				if code, ok := ic.LookupKey(m.Key); ok {
-					_ = ic.PressKey(code)
-				}
+				_, _ = ic.Tap(m.Key)
 			case "kh": // key hold state (1=down, 2=repeat, 0=up)
 				if code, ok := ic.LookupKey(m.Key); ok {
 					switch m.State {
@@ -127,12 +131,12 @@ func main() {
 			_ = json.NewDecoder(r.Body).Decode(&body)
 			key = body.Key
 		}
-		code, ok := ic.LookupKey(key)
-		if !ok {
+		code, err := ic.Tap(key)
+		if code == 0 {
 			writeJSON(w, http.StatusBadRequest, map[string]any{"ok": false, "error": "unknown key: " + key})
 			return
 		}
-		if err := ic.PressKey(code); err != nil {
+		if err != nil {
 			writeJSON(w, http.StatusInternalServerError, map[string]any{"ok": false, "error": err.Error()})
 			return
 		}
@@ -166,8 +170,8 @@ func main() {
 			Text   string `json:"text"`
 			Submit bool   `json:"submit"`
 		}
-		if err := json.NewDecoder(r.Body).Decode(&body); err != nil {
-			writeJSON(w, http.StatusBadRequest, map[string]any{"ok": false, "error": "invalid json"})
+		if err := json.NewDecoder(http.MaxBytesReader(w, r.Body, 16384)).Decode(&body); err != nil || !validText(body.Text) {
+			writeJSON(w, http.StatusBadRequest, map[string]any{"ok": false, "error": "invalid keyboard request"})
 			return
 		}
 		if err := ic.TypeText(body.Text, body.Submit); err != nil {
@@ -325,6 +329,6 @@ func main() {
 		ReadHeaderTimeout: 5 * time.Second,
 	}
 
-	log.Printf("CineDeck Remote listening on http://%s%s", detectLocalIP(), *addr)
+	log.Printf("CineDeck Remote listening on %s", *addr)
 	log.Fatal(srv.ListenAndServe())
 }

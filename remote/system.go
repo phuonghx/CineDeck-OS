@@ -419,6 +419,10 @@ func (sc *SystemController) CaptureScreenJPEG() ([]byte, error) {
 	if err != nil {
 		return nil, fmt.Errorf("screencap failed: %v", err)
 	}
+	// Some projector builds print a diagnostic line before the image.
+	if i := bytes.Index(rawPNG, []byte("\x89PNG\r\n\x1a\n")); i > 0 {
+		rawPNG = rawPNG[i:]
+	}
 	src, err := png.Decode(bytes.NewReader(rawPNG))
 	if err != nil {
 		return nil, fmt.Errorf("png decode failed: %v", err)

@@ -67,7 +67,12 @@ const messages = {
     "cast_active": "Ready for iPhone / DLNA",
     "cast_inactive": "Off • Ports 5000 / 8100 closed",
     "offline": "Cannot reach cinedeck-remote (127.0.0.1:8888)",
-    "language": "Language"
+    "language": "Language",
+    "keys": "Keyboard",
+    "space": "Space",
+    "latinize": "Remove accents",
+    "okKey": "OK",
+    "navHint": "Swipe to navigate • Tap for OK • Two fingers for Menu"
   },
   "vi": {
     "confirm": "Xác nhận",
@@ -137,7 +142,12 @@ const messages = {
     "cast_active": "Đang mở chiếu màn hình iPhone/DLNA",
     "cast_inactive": "Đã tắt • Đóng cổng 5000 / 8100",
     "offline": "Không gọi được cinedeck-remote (127.0.0.1:8888)",
-    "language": "Ngôn ngữ"
+    "language": "Ngôn ngữ",
+    "keys": "Bàn phím",
+    "space": "Dấu cách",
+    "latinize": "Bỏ dấu",
+    "okKey": "OK",
+    "navHint": "Vuốt để di chuyển • Chạm để chọn • Hai ngón để mở menu"
   },
   "zh": {
     "confirm": "确认",
@@ -207,7 +217,12 @@ const messages = {
     "cast_active": "可投屏 iPhone / DLNA",
     "cast_inactive": "端口 5000 / 8100 已关闭",
     "offline": "遥控服务不可用",
-    "language": "语言"
+    "language": "语言",
+    "keys": "键盘",
+    "space": "空格",
+    "latinize": "移除重音符号",
+    "okKey": "OK",
+    "navHint": "滑动导航 • 轻触确定 • 双指打开菜单"
   },
   "ja": {
     "confirm": "確認",
@@ -277,7 +292,12 @@ const messages = {
     "cast_active": "iPhone / DLNA 対応",
     "cast_inactive": "ポート 5000 / 8100 閉鎖",
     "offline": "リモコンに接続できません",
-    "language": "言語"
+    "language": "言語",
+    "keys": "キーボード",
+    "space": "スペース",
+    "latinize": "アクセントを削除",
+    "okKey": "OK",
+    "navHint": "スワイプで移動 • タップで決定 • 2本指でメニュー"
   },
   "ko": {
     "confirm": "확인",
@@ -347,7 +367,12 @@ const messages = {
     "cast_active": "iPhone / DLNA 준비됨",
     "cast_inactive": "포트 5000 / 8100 닫힘",
     "offline": "리모컨 연결 실패",
-    "language": "언어"
+    "language": "언어",
+    "keys": "키보드",
+    "space": "공백",
+    "latinize": "악센트 제거",
+    "okKey": "OK",
+    "navHint": "밀어서 이동 • 탭하여 선택 • 두 손가락으로 메뉴"
   },
   "es": {
     "confirm": "Confirmar",
@@ -417,7 +442,12 @@ const messages = {
     "cast_active": "Listo para iPhone / DLNA",
     "cast_inactive": "Puertos 5000 / 8100 cerrados",
     "offline": "Control remoto sin conexión",
-    "language": "Idioma"
+    "language": "Idioma",
+    "keys": "Teclado",
+    "space": "Espacio",
+    "latinize": "Quitar acentos",
+    "okKey": "OK",
+    "navHint": "Desliza para navegar • Toca para aceptar • Dos dedos para el menú"
   },
   "fr": {
     "confirm": "Confirmer",
@@ -487,7 +517,12 @@ const messages = {
     "cast_active": "Prêt pour iPhone / DLNA",
     "cast_inactive": "Ports 5000 / 8100 fermés",
     "offline": "Télécommande hors ligne",
-    "language": "Langue"
+    "language": "Langue",
+    "keys": "Clavier",
+    "space": "Espace",
+    "latinize": "Retirer les accents",
+    "okKey": "OK",
+    "navHint": "Balayer pour naviguer • Toucher pour valider • Deux doigts pour le menu"
   },
   "de": {
     "confirm": "Bestätigen",
@@ -557,7 +592,12 @@ const messages = {
     "cast_active": "Bereit für iPhone / DLNA",
     "cast_inactive": "Ports 5000 / 8100 geschlossen",
     "offline": "Fernbedienung offline",
-    "language": "Sprache"
+    "language": "Sprache",
+    "keys": "Tastatur",
+    "space": "Leerzeichen",
+    "latinize": "Akzente entfernen",
+    "okKey": "OK",
+    "navHint": "Wischen zum Navigieren • Tippen für OK • Zwei Finger fürs Menü"
   },
   "pt": {
     "confirm": "Confirmar",
@@ -627,7 +667,12 @@ const messages = {
     "cast_active": "Pronto para iPhone / DLNA",
     "cast_inactive": "Portas 5000 / 8100 fechadas",
     "offline": "Controle desconectado",
-    "language": "Idioma"
+    "language": "Idioma",
+    "keys": "Teclado",
+    "space": "Espaço",
+    "latinize": "Remover acentos",
+    "okKey": "OK",
+    "navHint": "Deslize para navegar • Toque para confirmar • Dois dedos para o menu"
   },
   "th": {
     "confirm": "ยืนยัน",
@@ -697,6 +742,11 @@ const messages = {
     "cast_active": "พร้อมรับ iPhone / DLNA",
     "cast_inactive": "ปิดพอร์ต 5000 / 8100 แล้ว",
     "offline": "รีโมตออฟไลน์",
-    "language": "ภาษา"
+    "language": "ภาษา",
+    "keys": "แป้นพิมพ์",
+    "space": "เว้นวรรค",
+    "latinize": "ลบเครื่องหมายกำกับเสียง",
+    "okKey": "OK",
+    "navHint": "ปัดเพื่อเลื่อน • แตะเพื่อตกลง • สองนิ้วเพื่อเปิดเมนู"
   }
 };
