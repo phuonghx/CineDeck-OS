@@ -2,15 +2,17 @@
 
 Films, applications et sources sur un seul écran. Pilotez la séance depuis votre téléphone.
 
-[Télécharger](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Aperçu](https://phuonghx.github.io/CineDeck-OS/fr/#preview)
+[Télécharger](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Aperçu](https://phuonghx.github.io/CineDeck-OS/fr/#preview)
 
-Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+
+[Télécommande v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
 
 ![Écran d’accueil](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## Le cinéma dans la poche
 
-Explorez les quatre écrans de la télécommande compilée depuis les sources. Les captures utilisent des données fictives et n’envoient aucune commande.
+Explorez les quatre écrans de la télécommande v1.1.0. Les captures utilisent des données fictives et n’envoient aucune commande.
 
 - **Télécommande** — Naviguer, lire et régler le volume
 

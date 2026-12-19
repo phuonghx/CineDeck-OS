@@ -2,15 +2,17 @@
 
 Phim, ứng dụng và nguồn phát trên cùng một màn hình. Điều khiển ngay từ điện thoại.
 
-[Tải xuống](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Xem thử](https://phuonghx.github.io/CineDeck-OS/vi/#preview)
+[Tải xuống](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Xem thử](https://phuonghx.github.io/CineDeck-OS/vi/#preview)
 
-Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+
+[Điều khiển v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
 
 ![Màn hình chính](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## Rạp phim trong tầm tay
 
-Khám phá 4 màn hình của remote được dựng từ mã nguồn mới. Ảnh dùng dữ liệu mẫu và không gửi lệnh đến máy chiếu.
+Khám phá 4 màn hình của Remote v1.1.0. Ảnh dùng dữ liệu mẫu và không gửi lệnh đến máy chiếu.
 
 - **Điều khiển** — Điều hướng, phát phim và chỉnh âm lượng
 

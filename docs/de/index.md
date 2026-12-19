@@ -2,15 +2,17 @@
 
 Filme, Apps und Eingänge auf einem Bildschirm. Steuere den Filmabend mit deinem Smartphone.
 
-[Download](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Vorschau](https://phuonghx.github.io/CineDeck-OS/de/#preview)
+[Download](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Vorschau](https://phuonghx.github.io/CineDeck-OS/de/#preview)
 
-Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+
+[Fernbedienung v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
 
 ![Startbildschirm](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## Kino im Taschenformat
 
-Erkunde vier Ansichten der aus dem Quellcode erstellten Fernbedienung. Die Bilder zeigen Beispieldaten und senden keine Befehle.
+Erkunde vier Ansichten der Fernbedienung v1.1.0. Die Bilder zeigen Beispieldaten und senden keine Befehle.
 
 - **Fernbedienung** — Navigieren, abspielen und Lautstärke ändern
 

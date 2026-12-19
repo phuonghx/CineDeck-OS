@@ -55,7 +55,7 @@ $ogAlternates
 <div class="sky"></div>
 <h1><span class="eyebrow">$title</span>Cine<span class="accent">Deck</span></h1>
 <p class="lead">$lead</p>
-<div class="actions"><a class="primary" href="$repo/releases/latest">↓ &nbsp; $download</a><a class="secondary" href="#preview">▷ &nbsp; $preview</a></div>
+<div class="actions"><a class="primary" href="$releaseUrl">↓ &nbsp; $download</a><a class="secondary" href="#preview">▷ &nbsp; $preview</a></div>
 <div class="theater">
 <a data-slide="home" href="${base}assets/home.png"><img class="tv" src="${base}assets/home-1600.webp"
     srcset="${base}assets/home-768.webp 768w, ${base}assets/home-1600.webp 1600w"
@@ -78,8 +78,9 @@ $ogAlternates
 <section class="split reverse"><div><p class="eyebrow">02 &nbsp; / &nbsp; Android TV</p><h2>$focusTitle</h2><p>$focus</p><a data-slide="home" href="${base}assets/home.png">$zoom ↗</a></div>
 <a data-slide="languages" href="${base}assets/languages.png"><img class="tv" src="${base}assets/languages-960.webp" width="960" height="540" alt="$picker" loading="lazy"></a></section>
 <section id="setup"><p class="eyebrow">03 &nbsp; / &nbsp; $setup</p><h2>$before</h2>
-<details open><summary>CineDeck APK · Android 8+</summary><p>$android</p><a href="$readme">$guide ↗</a> &nbsp; · &nbsp; <a href="$checksums">SHA-256 ↗</a></details>
-<details open><summary>$remote · ARMv7</summary><p>$arm</p><a href="$tailscale">Tailscale · $private ↗</a></details>
+<details open><summary>CineDeck APK $launcherVersion · Android 8+</summary><p>$android</p><div class="downloads"><a href="$apkUrl">↓ $download APK</a><a href="$readme">$guide ↗</a><a href="$checksums">SHA-256 ↗</a></div></details>
+<details open><summary>$remote $remoteVersion · ARMv7</summary><p>$arm</p>
+<div class="downloads"><a href="$serviceUrl">↓ $download $remote · ARMv7</a><a href="$initUrl">cinedeck_remote.rc</a><a href="$checksums">SHA-256 ↗</a><a href="$tailscale">Tailscale · $private ↗</a></div></details>
 <div class="actions"><a class="primary" href="$releaseUrl">↓ &nbsp; $download $version</a><button id="share" class="secondary">$share ↗</button></div>
 </section>
 </main>

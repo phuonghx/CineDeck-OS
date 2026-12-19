@@ -2,15 +2,17 @@
 
 Filmes, apps e entradas em uma só tela. Controle a sessão pelo celular.
 
-[Baixar](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [Prévia](https://phuonghx.github.io/CineDeck-OS/pt/#preview)
+[Baixar](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Prévia](https://phuonghx.github.io/CineDeck-OS/pt/#preview)
 
-Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+
+[Controle v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
 
 ![Tela inicial](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## Cinema no seu bolso
 
-Explore as quatro telas do controle compilado a partir do código-fonte. As capturas usam dados de exemplo e não enviam comandos.
+Explore as quatro telas do controle v1.1.0. As capturas usam dados de exemplo e não enviam comandos.
 
 - **Controle** — Navegue, reproduza e ajuste o volume
 

@@ -1,6 +1,6 @@
 # CineDeck OS · Launcher Android TV và điều khiển máy chiếu
 
-[**Tải v1.0.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [Hướng dẫn Tailscale](tailscale/README.vi.md) · [English](README.md) · [Xem demo](https://phuonghx.github.io/CineDeck-OS/vi/) · [Báo cáo thiết bị](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [Giấy phép](LICENSE)
+[**Tải v1.1.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Hướng dẫn Tailscale](tailscale/README.vi.md) · [English](README.md) · [Xem demo](https://phuonghx.github.io/CineDeck-OS/vi/) · [Báo cáo thiết bị](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [Giấy phép](LICENSE)
 
 [![Màn hình chính và điều khiển trên điện thoại của CineDeck](docs/assets/share.png)](https://phuonghx.github.io/CineDeck-OS/vi/)
 
@@ -15,7 +15,7 @@ CineDeck đưa nguồn phát, phim và ứng dụng lên cùng một màn hình.
 - **Bảng điều khiển** mở bằng biểu tượng thanh trượt ở góc trên. Một số firmware dùng phím Menu để mở cài đặt riêng.
 - **Ngôn ngữ** mặc định là tiếng Anh. Chọn EN để chuyển giữa tiếng Anh, Việt, Trung giản thể, Nhật, Hàn, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha và Thái. Launcher và trình duyệt lưu lựa chọn độc lập.
 
-Ảnh remote dùng dữ liệu mẫu. Để có bàn phím và chế độ điều hướng bằng cử chỉ, hãy biên dịch remote từ mã nguồn hiện tại.
+Ảnh minh họa [Remote v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) dùng dữ liệu mẫu. Nếu đã dùng launcher v1.0.0, bạn chỉ cần cập nhật remote rồi tải lại trang trên điện thoại.
 
 | Điều khiển | Bàn di | Bàn phím | Hệ thống |
 | :---: | :---: | :---: | :---: |
@@ -30,7 +30,7 @@ Nếu tự build từ mã nguồn, cần Git, JDK 24, Android SDK Platform 36, B
 
 ### Dùng bản dựng sẵn
 
-Tải [CineDeck-v1.0.0.apk](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/CineDeck-v1.0.0.apk) và [SHA256SUMS.txt](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt). Đối chiếu mã SHA-256 bằng `Get-FileHash CineDeck-v1.0.0.apk` trên PowerShell. Bản dùng cá nhân này ký bằng chứng chỉ phát triển. Chuyển thẳng đến bước 2 và thay đường dẫn APK bằng tệp vừa tải. Không bắt buộc cài remote.
+Tải [CineDeck-v1.0.0.apk](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk) và [SHA256SUMS.txt](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt). Đối chiếu mã SHA-256 bằng `Get-FileHash CineDeck-v1.0.0.apk` trên PowerShell. Bản dùng cá nhân này ký bằng chứng chỉ phát triển. Chuyển thẳng đến bước 2 và thay đường dẫn APK bằng tệp vừa tải. Không bắt buộc cài remote.
 
 ### 1. Tải mã và build
 
@@ -61,6 +61,12 @@ Kiểm tra thao tác bằng remote vật lý. Khi đã hài lòng, nhấn Home v
 
 > [!WARNING]
 > Dịch vụ chạy với quyền hệ thống, chưa có đăng nhập hay HTTPS tích hợp. Thiết bị truy cập được cổng 8888 có thể điều khiển nguồn, chụp màn hình và thay đổi dịch vụ. Chỉ dùng trên mạng riêng đáng tin cậy, có cách ly phù hợp. Không mở cổng ADB hoặc remote ra Internet.
+
+### Tải Remote v1.1.0
+
+[Tải remote ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [Cấu hình init](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+
+Dịch vụ chạy trên máy chiếu. Tên tệp khi cài là `/system/bin/cinedeck-remote`. Kiểm tra SHA-256 và khả năng tương thích trước khi cài. Cấu hình init và APK launcher v1.0.0 giữ nguyên. Script triển khai bên dưới tự biên dịch từ mã nguồn nên không cần tải tệp thực thi riêng.
 
 ### Nhập văn bản và điều hướng
 

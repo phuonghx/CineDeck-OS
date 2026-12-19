@@ -80,6 +80,9 @@ footer{border-top:1px solid var(--line);color:var(--muted);padding:32px 0}
 h2{line-height:1.14}
 #languages div{right:-70px}
 #setup .actions{gap:10px}
+.downloads{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;font-size:15px}
+.downloads a:first-child{padding:10px 16px;border-radius:24px;border:1px solid #ffbf5566;background:#211d17}
+.downloads a:first-child:hover{background:#332a1d}
 
 h1{font-size:clamp(54px,16vw,100px)}
 nav > a:nth-child(-n+2){display:none}

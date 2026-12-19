@@ -1,6 +1,6 @@
 # CineDeck OS · Android TV launcher & projector web remote
 
-[**Download v1.0.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [Private access with Tailscale](tailscale/README.md) · [**Interactive preview**](https://phuonghx.github.io/CineDeck-OS/) · [Tiếng Việt](README.vi.md) · [Quick start](#quick-start) · [Device reports](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [License](LICENSE)
+[**Download v1.1.0**](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Private access with Tailscale](tailscale/README.md) · [**Interactive preview**](https://phuonghx.github.io/CineDeck-OS/) · [Tiếng Việt](README.vi.md) · [Quick start](#quick-start) · [Device reports](https://github.com/phuonghx/CineDeck-OS/issues/new?template=device.md) · [License](LICENSE)
 
 [![CineDeck Android TV launcher running on a Beecube projector alongside its mobile web remote](docs/assets/share.png)](https://phuonghx.github.io/CineDeck-OS/)
 
@@ -21,7 +21,7 @@ CineDeck gives a smart projector a simple home screen and a remote that runs in 
 
 Use the arrow keys to move the gold highlight. Press **OK** to launch, or hold **OK** for app details, hide/show and uninstall actions. Use the apps icon to reveal hidden items. Select the sliders icon for quick controls. Some firmware intercepts the Menu key.
 
-The remote preview shows the current source build with sample data. Build the service from source for the keyboard and swipe controls.
+This preview shows [Remote v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) with sample data. If you already use launcher v1.0.0, update just the remote and refresh the page on your phone.
 
 | Remote | Trackpad | Keyboard | System |
 | :---: | :---: | :---: | :---: |
@@ -44,7 +44,7 @@ English · Tiếng Việt · 简体中文 · 日本語 · 한국어 · Español 
 
 ### Install the prebuilt APK
 
-Download [CineDeck-v1.0.0.apk](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/CineDeck-v1.0.0.apk) and [SHA256SUMS.txt](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt). Compare the APK hash using `Get-FileHash CineDeck-v1.0.0.apk` or `sha256sum CineDeck-v1.0.0.apk`. This personal-use build is signed with a development certificate. Follow step 2 below, replacing the APK path with the downloaded file. The remote binary is optional.
+Download [CineDeck-v1.0.0.apk](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk) and [SHA256SUMS.txt](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt). Compare the APK hash using `Get-FileHash CineDeck-v1.0.0.apk` or `sha256sum CineDeck-v1.0.0.apk`. This personal-use build is signed with a development certificate. Follow step 2 below, replacing the APK path with the downloaded file. The remote binary is optional.
 
 ### 1. Build the launcher
 
@@ -91,7 +91,13 @@ Save the original Home component from the second command. Check D-pad navigation
 > [!WARNING]
 > The service runs with device privileges and listens on port 8888 without built-in authentication or HTTPS. Anyone with network access to it can operate the projector, capture the screen and change services. Use only on an isolated, trusted network. Never forward the remote or ADB ports to the public internet. The public demo contains static screenshots only.
 
-### Keyboard and gestures in the source build
+### Download Remote v1.1.0
+
+[Download the ARMv7 service](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [Android init configuration](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+
+The service runs on the projector as `/system/bin/cinedeck-remote`. Verify the checksum and firmware compatibility first. The init file and launcher v1.0.0 APK are unchanged. The deployment script below builds from source, so you can skip the binary download if you use the script.
+
+### Keyboard and gestures
 
 Select a text field on the TV first. In **Keyboard**, type with your phone or use the onscreen keys. **Send** inserts the draft. **Enter** inserts any remaining draft and submits once. The TV remote’s **OK** selects the highlighted key on a TV keyboard. To open a link, paste it in the URL field and press **Open**.
 

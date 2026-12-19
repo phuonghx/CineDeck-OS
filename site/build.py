@@ -16,6 +16,8 @@ assert set(locales) == set(messages)
 release = json.loads((DOCS / 'release.json').read_text('utf-8'))
 assert set(release['languages']) == set(locales)
 apk = next(a for a in release['assets'] if a['name'].endswith('.apk'))
+service = next(a for a in release['assets'] if a['name'].startswith('cinedeck-remote-'))
+init = next(a for a in release['assets'] if a['name'] == 'cinedeck_remote.rc')
 checksums = next(a for a in release['assets'] if a['name'] == 'SHA256SUMS.txt')
 og = dict(en='en_US', vi='vi_VN', zh='zh_CN', ja='ja_JP', ko='ko_KR',
           es='es_ES', fr='fr_FR', de='de_DE', pt='pt_BR', th='th_TH')
@@ -30,6 +32,7 @@ assets = {file.split('.')[0]: file + '?v=' + hashlib.sha256((DOCS / file).read_b
           for file in ('style.css', 'discovery.js', 'gallery.js')}
 for lang, labels in locales.items():
     assert labels.keys() == locales['en'].keys() and all(labels.values())
+    labels = dict(labels, intro=labels['intro'].format(remoteVersion=release['remoteVersion']))
     base = './' if lang == 'en' else '../'
     current = ' aria-current="page"'
     menu = ''.join(f'<a lang="{key}" hreflang="{key}" href="{base}{paths[key]}"{current if key == lang else ""}>{item["native"]}</a>'
@@ -45,7 +48,7 @@ for lang, labels in locales.items():
         'targetProduct': {'@type': 'SoftwareApplication', 'name': 'CineDeck',
             'operatingSystem': 'Android 8.0+', 'applicationCategory': 'UtilitiesApplication',
             'inLanguage': list(locales), 'screenshot': ROOT + 'assets/home.png',
-            'downloadUrl': apk['url'], 'softwareVersion': release['version'].lstrip('v'),
+            'downloadUrl': apk['url'], 'softwareVersion': release['launcherVersion'].lstrip('v'),
             'description': labels['android'], 'fileSize': '71 KiB',
             'releaseNotes': release['release'], 'isAccessibleForFree': True,
             'license': REPO + '/blob/main/LICENSE', 'image': ROOT + 'assets/icon.svg'}
@@ -61,6 +64,8 @@ for lang, labels in locales.items():
                           for key, v in og.items() if key != lang)
     html = template.substitute(
         {**assets, **{k: escape(v) for k, v in {**labels, **translation}.items()}},
+        apkUrl=apk['url'], serviceUrl=service['url'], initUrl=init['url'],
+        launcherVersion=release['launcherVersion'], remoteVersion=release['remoteVersion'],
         releaseUrl=release['release'], checksums=checksums['url'], version=release['version'], thumb=thumb,
         ogLocale=og[lang], ogAlternates=og_links, prefix=prefix, ext=ext, lang=lang, code=lang.upper(), root=ROOT, base=base, url=urls[lang],
         repo=REPO, alternates=alternates, menu=menu, schema=json.dumps(schema, ensure_ascii=False),
@@ -70,9 +75,11 @@ for lang, labels in locales.items():
     (folder / 'index.html').write_bytes(html.encode())
     markdown = [
         '# CineDeck OS · ' + labels['title'], labels['lead'],
-        f"[{labels['download']}]({REPO}/releases/latest) · [{labels['preview']}]({urls[lang]}#preview)",
-        f"Android 8+ · APK 71 KiB · [{release['version']}]({release['release']}) · "
+        f"[{labels['download']}]({release['release']}) · [{labels['preview']}]({urls[lang]}#preview)",
+        f"Android 8+ · APK {release['launcherVersion']} · 71 KiB · "
         f"[SHA-256]({checksums['url']})",
+        f"[{translation['remote']} {release['remoteVersion']} · ARMv7]({service['url']}) · "
+        f"[cinedeck_remote.rc]({init['url']}) · [APK {release['launcherVersion']}]({apk['url']})",
         f"![{labels['screen']}]({ROOT}assets/home.png)",
         '## ' + labels['phoneTitle'], labels['intro'],
         *(f"- **{translation[key]}** — {labels[text]}" for key, text in

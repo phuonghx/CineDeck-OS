@@ -2,15 +2,17 @@
 
 映画もアプリも入力切替もひとつの画面に。スマホから操作できます。
 
-[ダウンロード](https://github.com/phuonghx/CineDeck-OS/releases/latest) · [プレビュー](https://phuonghx.github.io/CineDeck-OS/ja/#preview)
+[ダウンロード](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [プレビュー](https://phuonghx.github.io/CineDeck-OS/ja/#preview)
 
-Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.0.0) · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.0.0/SHA256SUMS.txt)
+Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+
+[リモコン v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
 
 ![ホーム画面](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## 手のひらの映画館
 
-最新のソースからビルドしたリモコンの4画面を紹介します。画像はサンプルデータを使い、端末にコマンドを送りません。
+リモコン v1.1.0 の4画面を紹介します。画像はサンプルデータを使い、端末にコマンドを送りません。
 
 - **リモコン** — 移動、再生、音量調整
 

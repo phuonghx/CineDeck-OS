@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "CineDeck OS public release metadata",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Static release information only. No projector controls."
   },
   "servers": [
