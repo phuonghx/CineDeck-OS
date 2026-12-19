@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Check CineDeck launcher and phone remote requirements.",
       "url": "/CineDeck-OS/.well-known/agent-skills/cinedeck-compatibility/SKILL.md",
-      "digest": "sha256:d070c251fc87fc61bdcf0b5f06f51d68edf5240ae3e33fc711fdd17063629a5b"
+      "digest": "sha256:f75d2ca8b140c8f257658d89d55282dc82486b4702a2f2687358a713c79fe652"
     }
   ]
 }

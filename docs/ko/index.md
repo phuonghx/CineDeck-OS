@@ -2,17 +2,17 @@
 
 영화, 앱, 입력을 한 화면에서 관리하고 휴대폰으로 제어하세요.
 
-[다운로드](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [미리보기](https://phuonghx.github.io/CineDeck-OS/ko/#preview)
+[다운로드](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.2.0) · [미리보기](https://phuonghx.github.io/CineDeck-OS/ko/#preview)
 
-Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+Android 8+ · APK v1.2.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/SHA256SUMS.txt)
 
-[리모컨 v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
+[리모컨 v1.2.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck-remote-v1.2.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck_remote.rc) · [APK v1.2.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/CineDeck-v1.2.0.apk)
 
 ![홈 화면](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## 손안의 영화관
 
-리모컨 v1.1.0의 네 가지 화면을 살펴보세요. 예시 데이터로 만든 화면이며 기기에 명령을 보내지 않습니다.
+리모컨 v1.2.0의 네 가지 화면을 살펴보세요. 예시 데이터로 만든 화면이며 기기에 명령을 보내지 않습니다.
 
 - **리모컨** — 이동, 재생, 음량 조절
 
@@ -20,7 +20,7 @@ Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/Cine
 
 - **키보드** — 문자 입력, 링크 전송 및 Enter 키
 
-- **시스템** — 입력 전환 및 앱 실행
+- **시스템** — SmartTube, TizenTube 등 앱 실행
 
 ## 방향키에 맞춘 화면
 

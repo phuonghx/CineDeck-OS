@@ -2,17 +2,17 @@
 
 รวมภาพยนตร์ แอป และอินพุตไว้ในหน้าจอเดียว ควบคุมได้จากโทรศัพท์
 
-[ดาวน์โหลด](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [ดูตัวอย่าง](https://phuonghx.github.io/CineDeck-OS/th/#preview)
+[ดาวน์โหลด](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.2.0) · [ดูตัวอย่าง](https://phuonghx.github.io/CineDeck-OS/th/#preview)
 
-Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+Android 8+ · APK v1.2.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/SHA256SUMS.txt)
 
-[รีโมต v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
+[รีโมต v1.2.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck-remote-v1.2.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck_remote.rc) · [APK v1.2.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/CineDeck-v1.2.0.apk)
 
 ![หน้าหลัก](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## โรงหนังในมือคุณ
 
-ดูรีโมต v1.1.0 ทั้ง 4 หน้าจอ ภาพใช้ข้อมูลตัวอย่างและไม่ส่งคำสั่งไปยังอุปกรณ์
+ดูรีโมต v1.2.0 ทั้ง 4 หน้าจอ ภาพใช้ข้อมูลตัวอย่างและไม่ส่งคำสั่งไปยังอุปกรณ์
 
 - **รีโมต** — นำทาง เล่น และปรับเสียง
 
@@ -20,7 +20,7 @@ Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/Cine
 
 - **แป้นพิมพ์** — พิมพ์ข้อความ ส่งลิงก์ และกด Enter
 
-- **ระบบ** — สลับอินพุตและเปิดแอป
+- **ระบบ** — เปิด SmartTube, TizenTube และแอปอื่น ๆ
 
 ## ออกแบบมาเพื่อปุ่มทิศทาง
 

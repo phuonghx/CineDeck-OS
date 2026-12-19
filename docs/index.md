@@ -2,17 +2,17 @@
 
 Your movies, apps and inputs on one screen. Control the show from your phone.
 
-[Download](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Preview](https://phuonghx.github.io/CineDeck-OS/#preview)
+[Download](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.2.0) · [Preview](https://phuonghx.github.io/CineDeck-OS/#preview)
 
-Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+Android 8+ · APK v1.2.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/SHA256SUMS.txt)
 
-[Remote v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
+[Remote v1.2.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck-remote-v1.2.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck_remote.rc) · [APK v1.2.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/CineDeck-v1.2.0.apk)
 
 ![Home screen](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## A cinema in your pocket
 
-Explore all four views of Remote v1.1.0. These screenshots use sample data and send no commands.
+Explore all four views of Remote v1.2.0. These screenshots use sample data and send no commands.
 
 - **Remote** — Navigate, play and adjust volume
 
@@ -20,7 +20,7 @@ Explore all four views of Remote v1.1.0. These screenshots use sample data and s
 
 - **Keyboard** — Type, send links and press Enter
 
-- **System** — Switch inputs and launch apps
+- **System** — Open SmartTube, TizenTube or other apps
 
 ## Made for the D-pad
 

@@ -2,17 +2,17 @@
 
 Filme, Apps und Eingänge auf einem Bildschirm. Steuere den Filmabend mit deinem Smartphone.
 
-[Download](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.1.0) · [Vorschau](https://phuonghx.github.io/CineDeck-OS/de/#preview)
+[Download](https://github.com/phuonghx/CineDeck-OS/releases/tag/v1.2.0) · [Vorschau](https://phuonghx.github.io/CineDeck-OS/de/#preview)
 
-Android 8+ · APK v1.0.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/SHA256SUMS.txt)
+Android 8+ · APK v1.2.0 · 71 KiB · [SHA-256](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/SHA256SUMS.txt)
 
-[Fernbedienung v1.1.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck-remote-v1.1.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/cinedeck_remote.rc) · [APK v1.0.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.1.0/CineDeck-v1.0.0.apk)
+[Fernbedienung v1.2.0 · ARMv7](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck-remote-v1.2.0-linux-armv7) · [cinedeck_remote.rc](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/cinedeck_remote.rc) · [APK v1.2.0](https://github.com/phuonghx/CineDeck-OS/releases/download/v1.2.0/CineDeck-v1.2.0.apk)
 
 ![Startbildschirm](https://phuonghx.github.io/CineDeck-OS/assets/home.png)
 
 ## Kino im Taschenformat
 
-Erkunde vier Ansichten der Fernbedienung v1.1.0. Die Bilder zeigen Beispieldaten und senden keine Befehle.
+Erkunde vier Ansichten der Fernbedienung v1.2.0. Die Bilder zeigen Beispieldaten und senden keine Befehle.
 
 - **Fernbedienung** — Navigieren, abspielen und Lautstärke ändern
 
@@ -20,7 +20,7 @@ Erkunde vier Ansichten der Fernbedienung v1.1.0. Die Bilder zeigen Beispieldaten
 
 - **Tastatur** — Text eingeben, Links senden und bestätigen
 
-- **System** — Eingang wechseln und Apps öffnen
+- **System** — SmartTube, TizenTube und andere Apps öffnen
 
 ## Für das Steuerkreuz gemacht
 
