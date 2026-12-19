@@ -6,6 +6,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/remote.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/trackpad.png</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/keyboard.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/apps.png</image:loc></image:image>
   </url>
   <url>
@@ -14,6 +15,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/vi-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/vi-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/vi-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/vi-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -22,6 +24,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/zh-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/zh-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/zh-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/zh-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -30,6 +33,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ja-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ja-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ja-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ja-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -38,6 +42,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ko-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ko-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ko-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/ko-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -46,6 +51,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/es-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/es-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/es-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/es-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -54,6 +60,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/fr-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/fr-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/fr-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/fr-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -62,6 +69,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/de-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/de-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/de-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/de-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -70,6 +78,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/pt-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/pt-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/pt-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/pt-apps.webp</image:loc></image:image>
   </url>
   <url>
@@ -78,6 +87,7 @@
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/languages.png</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/th-remote.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/th-trackpad.webp</image:loc></image:image>
+    <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/th-keyboard.webp</image:loc></image:image>
     <image:image><image:loc>https://phuonghx.github.io/CineDeck-OS/assets/screens/th-apps.webp</image:loc></image:image>
   </url>
 </urlset>

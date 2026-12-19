@@ -15,10 +15,12 @@ CineDeck đưa nguồn phát, phim và ứng dụng lên cùng một màn hình.
 - **Bảng điều khiển** mở bằng biểu tượng thanh trượt ở góc trên. Một số firmware dùng phím Menu để mở cài đặt riêng.
 - **Ngôn ngữ** mặc định là tiếng Anh. Chọn EN để chuyển giữa tiếng Anh, Việt, Trung giản thể, Nhật, Hàn, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha và Thái. Launcher và trình duyệt lưu lựa chọn độc lập.
 
-| Remote | Trackpad | Hệ thống |
-| :---: | :---: | :---: |
-| ![Điều khiển hướng và âm lượng](docs/assets/remote.png) | ![Bàn di chuột và nhập văn bản](docs/assets/trackpad.png) | ![Nguồn phát và danh sách ứng dụng](docs/assets/apps.png) |
-| Điều hướng, phát phim, chỉnh âm lượng và lấy nét | Di chuột, chạm hai ngón để bấm phải, nhập ASCII và gửi liên kết | Chuyển HDMI, mở ứng dụng, chụp màn hình và hẹn giờ tắt |
+Ảnh remote dùng dữ liệu mẫu. Để có bàn phím và chế độ điều hướng bằng cử chỉ, hãy biên dịch remote từ mã nguồn hiện tại.
+
+| Điều khiển | Bàn di | Bàn phím | Hệ thống |
+| :---: | :---: | :---: | :---: |
+| ![Điều hướng và âm lượng](docs/assets/screens/vi-remote.webp) | ![Bàn di và D-pad](docs/assets/screens/vi-trackpad.webp) | ![Bàn phím có nút Gửi và Enter riêng](docs/assets/screens/vi-keyboard.webp) | ![Nguồn phát và ứng dụng](docs/assets/screens/vi-apps.webp) |
+| Điều hướng, phát phim và chỉnh âm lượng | Di chuột hoặc vuốt để điều hướng | Nhập chữ, gửi liên kết và nhấn Enter | Chuyển nguồn phát và mở ứng dụng |
 
 Launcher tự tìm ứng dụng đã cài. Web remote dùng [danh sách phím tắt có sẵn](remote/system.go). Các ứng dụng bên thứ ba trong ảnh thuộc máy thử nghiệm và không đi kèm CineDeck.
 
@@ -59,6 +61,14 @@ Kiểm tra thao tác bằng remote vật lý. Khi đã hài lòng, nhấn Home v
 
 > [!WARNING]
 > Dịch vụ chạy với quyền hệ thống, chưa có đăng nhập hay HTTPS tích hợp. Thiết bị truy cập được cổng 8888 có thể điều khiển nguồn, chụp màn hình và thay đổi dịch vụ. Chỉ dùng trên mạng riêng đáng tin cậy, có cách ly phù hợp. Không mở cổng ADB hoặc remote ra Internet.
+
+### Nhập văn bản và điều hướng
+
+Chọn ô nhập trên TV, sau đó mở **Bàn phím** trên remote. **Gửi** chỉ chèn nội dung. **Enter** gửi phần còn lại và xác nhận một lần. Phím **OK** trên D-pad vẫn chọn ký tự đang được tô sáng. Muốn mở thẳng liên kết, dán vào ô liên kết rồi nhấn **Mở**.
+
+Remote hỗ trợ ký tự ASCII in được. Khi gõ tiếng Việt, chọn **Bỏ dấu** để xem trước nội dung. Phím ⌫ cạnh các chữ cái sửa bản nháp. Nút xóa ở hàng bên dưới tác động lên TV. Nhấn **Chụp** để xem màn hình TV và chạm vào ảnh để cập nhật.
+
+Trong **Bàn di**, chọn **D-pad** để vuốt điều hướng, chạm một ngón để chọn và hai ngón để mở menu. Chế độ này tự bật nếu dịch vụ không mở được thiết bị chuột.
 
 ### 1. Kiểm tra trước khi cài
 

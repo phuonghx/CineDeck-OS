@@ -10,11 +10,13 @@ Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/rel
 
 ## A cinema in your pocket
 
-Pick a view to explore the phone remote. This demo uses screenshots and sends no commands.
+Explore four views of the remote built from source. These screenshots use sample data and send no commands.
 
 - **Remote** — Navigate, play and adjust volume
 
-- **Trackpad** — Move, type and send links
+- **Trackpad** — Move the pointer or swipe to navigate
+
+- **Keyboard** — Type, send links and press Enter
 
 - **System** — Switch inputs and launch apps
 

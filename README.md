@@ -13,7 +13,7 @@ CineDeck gives a smart projector a simple home screen and a remote that runs in 
 | [Launcher](launcher/) | Five-column app grid, D-pad focus, hidden apps and a quick control panel | Android 8.0+ (API 26), installable APK |
 | [Web remote](remote/) | Phone controls, text input, links, screenshots and a sleep timer | Privileged Linux ARMv7 daemon, compatible input devices, trusted LAN |
 | [Tailscale integration](tailscale/) | Optional userspace networking and Android init example | Separate Tailscale binaries and device-specific system setup |
-| [GitHub Pages](https://phuonghx.github.io/CineDeck-OS/) | Switch between real screenshots from the device | Any modern browser, no hardware required |
+| [GitHub Pages](https://phuonghx.github.io/CineDeck-OS/) | Explore launcher screenshots and remote views with sample data | Any modern browser, no hardware required |
 
 ## See it in action
 
@@ -21,10 +21,12 @@ CineDeck gives a smart projector a simple home screen and a remote that runs in 
 
 Use the arrow keys to move the gold highlight. Press **OK** to launch, or hold **OK** for app details, hide/show and uninstall actions. Use the apps icon to reveal hidden items. Select the sliders icon for quick controls. Some firmware intercepts the Menu key.
 
-| Remote | Trackpad | System |
-| :---: | :---: | :---: |
-| ![D-pad, playback and volume controls](docs/assets/remote.png) | ![Trackpad, keyboard and URL input](docs/assets/trackpad.png) | ![Inputs and quick app shortcuts](docs/assets/apps.png) |
-| Hold direction, volume or focus buttons. | Tap to click, tap with two fingers for right-click, or send ASCII text. | Open shortcuts, capture the screen, change services or set a sleep timer. |
+The remote preview shows the current source build with sample data. Build the service from source for the keyboard and swipe controls.
+
+| Remote | Trackpad | Keyboard | System |
+| :---: | :---: | :---: | :---: |
+| ![D-pad, playback and volume](docs/assets/remote.png) | ![Pointer and D-pad modes](docs/assets/trackpad.png) | ![Keyboard with separate Send and Enter controls](docs/assets/keyboard.png) | ![Inputs and shortcuts](docs/assets/apps.png) |
+| Navigate, play and adjust volume. | Move the pointer or swipe to navigate. | Type, send links and press Enter. | Switch inputs and open apps. |
 
 The launcher discovers installed apps. The phone uses a [curated shortcut list](remote/system.go), so some shortcuts may be unavailable on your device. The screenshots show third-party apps installed on the test projector. CineDeck does not include those apps or any media.
 
@@ -88,6 +90,25 @@ Save the original Home component from the second command. Check D-pad navigation
 
 > [!WARNING]
 > The service runs with device privileges and listens on port 8888 without built-in authentication or HTTPS. Anyone with network access to it can operate the projector, capture the screen and change services. Use only on an isolated, trusted network. Never forward the remote or ADB ports to the public internet. The public demo contains static screenshots only.
+
+### Keyboard and gestures in the source build
+
+Select a text field on the TV first. In **Keyboard**, type with your phone or use the onscreen keys. **Send** inserts the draft. **Enter** inserts any remaining draft and submits once. The TV remote’s **OK** selects the highlighted key on a TV keyboard. To open a link, paste it in the URL field and press **Open**.
+
+The keyboard sends printable ASCII only. For Vietnamese, tap **Remove accents** to review a plain-text version before sending. The top backspace edits the draft. The lower controls delete or insert a space on the TV. Tap **Capture** to check the TV screen, then tap the image to refresh it.
+
+In **Trackpad**, select **D-pad** to swipe between items, tap to select or tap with two fingers for the menu. This mode activates automatically if the service cannot open the mouse device.
+
+### Test locally on Android TV
+
+Start a 32-bit x86 Android TV emulator (API 31) with ADB available. Run these commands from the repository root in PowerShell.
+
+```powershell
+./scripts/deploy-launcher.ps1 -BuildOnly
+./scripts/test-tv-remote.ps1 -Target emulator-5554
+```
+
+Open [the local remote](http://127.0.0.1:18888/) on the host. The script installs the launcher, builds the x86 service and starts it under the Android shell on loopback with ADB forwarding. Run it again after restarting the emulator. This tests navigation, text entry and screen capture. Optical focus, HDMI and other vendor features require projector hardware.
 
 ### Build and check compatibility
 

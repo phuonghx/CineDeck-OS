@@ -90,7 +90,7 @@ nav,header,footer,.actions{gap:10px;font-size:13px}
 .metrics{grid-template-columns:1fr 1fr}
 .metrics div{padding-left:14px}
 .reverse div{order:0}
-.choices{grid-template-columns:repeat(3,1fr);gap:6px}
+.choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 button{text-align:center;padding:12px 4px;font-size:14px;overflow-wrap:anywhere;min-width:0}
 small{display:none}
 .stage .phone{width:min(66vw,255px)}

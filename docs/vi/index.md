@@ -10,11 +10,13 @@ Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/rel
 
 ## Rạp phim trong tầm tay
 
-Chọn một chế độ để xem giao diện trên điện thoại. Ảnh minh họa không gửi lệnh đến máy chiếu.
+Khám phá 4 màn hình của remote được dựng từ mã nguồn mới. Ảnh dùng dữ liệu mẫu và không gửi lệnh đến máy chiếu.
 
 - **Điều khiển** — Điều hướng, phát phim và chỉnh âm lượng
 
-- **Bàn di** — Di chuột, nhập chữ và gửi liên kết
+- **Bàn di** — Di chuột hoặc vuốt để điều hướng
+
+- **Bàn phím** — Nhập chữ, gửi liên kết và nhấn Enter
 
 - **Hệ thống** — Chuyển nguồn phát và mở ứng dụng
 

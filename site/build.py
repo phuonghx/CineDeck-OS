@@ -50,11 +50,11 @@ for lang, labels in locales.items():
             'releaseNotes': release['release'], 'isAccessibleForFree': True,
             'license': REPO + '/blob/main/LICENSE', 'image': ROOT + 'assets/icon.svg'}
     }
-    translation = {key: messages[lang][key] for key in ('remote', 'pad', 'system')}
+    translation = {key: messages[lang][key] for key in ('remote', 'pad', 'keys', 'system')}
     guide = 'README.vi.md' if lang == 'vi' else 'README.md'
     prefix, ext = ('', 'png') if lang == 'en' else ('screens/' + lang + '-', 'webp')
     thumb = '-520.webp' if lang == 'en' else '.webp'
-    for view in ('remote', 'trackpad', 'apps'):
+    for view in ('remote', 'trackpad', 'keyboard', 'apps'):
         assert (DOCS / 'assets' / (prefix + view + '.' + ext)).is_file()
         assert (DOCS / 'assets' / (prefix + view + thumb)).is_file()
     og_links = '\n'.join(f'<meta property="og:locale:alternate" content="{v}">'
@@ -76,7 +76,7 @@ for lang, labels in locales.items():
         f"![{labels['screen']}]({ROOT}assets/home.png)",
         '## ' + labels['phoneTitle'], labels['intro'],
         *(f"- **{translation[key]}** — {labels[text]}" for key, text in
-          [('remote', 'direction'), ('pad', 'pointer'), ('system', 'controls')]),
+          [('remote', 'direction'), ('pad', 'pointer'), ('keys', 'typing'), ('system', 'controls')]),
         '## ' + labels['focusTitle'], labels['focus'],
         '## ' + labels['before'], labels['android'], labels['arm'],
         f"[{labels['guide']}]({REPO}/blob/main/{guide})",
@@ -90,7 +90,7 @@ entries = []
 for lang, url in urls.items():
     images = ['home.png', 'languages.png']
     images += [f'{view}.png' if lang == 'en' else f'screens/{lang}-{view}.webp'
-               for view in ('remote', 'trackpad', 'apps')]
+               for view in ('remote', 'trackpad', 'keyboard', 'apps')]
     entries.extend(['  <url>', f'    <loc>{url}</loc>'])
     for image in images:
         entries.append(f'    <image:image><image:loc>{ROOT}assets/{image}</image:loc></image:image>')

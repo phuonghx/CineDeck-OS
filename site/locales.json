@@ -8,9 +8,9 @@
     "setup": "Setup",
     "languages": "Languages",
     "phoneTitle": "A cinema in your pocket",
-    "intro": "Pick a view to explore the phone remote. This demo uses screenshots and sends no commands.",
+    "intro": "Explore four views of the remote built from source. These screenshots use sample data and send no commands.",
     "direction": "Navigate, play and adjust volume",
-    "pointer": "Move, type and send links",
+    "pointer": "Move the pointer or swipe to navigate",
     "controls": "Switch inputs and launch apps",
     "focusTitle": "Made for the D-pad",
     "focus": "Follow the gold outline. Hold OK to hide an app or see its details. Select EN to change language without changing Android.",
@@ -30,7 +30,8 @@
     "close": "Close",
     "zoomIn": "Zoom in",
     "zoomOut": "Zoom out",
-    "description": "CineDeck is a 71 KiB launcher for Android TV and smart projectors. Preview the phone remote, check compatibility and download the APK for Android 8+."
+    "description": "CineDeck is a 71 KiB launcher for Android TV and smart projectors. Preview the phone remote, check compatibility and download the APK for Android 8+.",
+    "typing": "Type, send links and press Enter"
   },
   "vi": {
     "native": "Tiếng Việt",
@@ -41,9 +42,9 @@
     "setup": "Cài đặt",
     "languages": "Ngôn ngữ",
     "phoneTitle": "Rạp phim trong tầm tay",
-    "intro": "Chọn một chế độ để xem giao diện trên điện thoại. Ảnh minh họa không gửi lệnh đến máy chiếu.",
+    "intro": "Khám phá 4 màn hình của remote được dựng từ mã nguồn mới. Ảnh dùng dữ liệu mẫu và không gửi lệnh đến máy chiếu.",
     "direction": "Điều hướng, phát phim và chỉnh âm lượng",
-    "pointer": "Di chuột, nhập chữ và gửi liên kết",
+    "pointer": "Di chuột hoặc vuốt để điều hướng",
     "controls": "Chuyển nguồn phát và mở ứng dụng",
     "focusTitle": "Chỉ cần phím điều hướng",
     "focus": "Di chuyển theo viền vàng. Giữ OK để ẩn hoặc xem thông tin ứng dụng. Chọn EN để đổi ngôn ngữ riêng cho CineDeck.",
@@ -63,7 +64,8 @@
     "close": "Đóng",
     "zoomIn": "Phóng to",
     "zoomOut": "Thu nhỏ",
-    "description": "CineDeck là launcher 71 KiB cho Android TV và máy chiếu. Xem thử điều khiển trên điện thoại, kiểm tra tương thích và tải APK cho Android 8 trở lên."
+    "description": "CineDeck là launcher 71 KiB cho Android TV và máy chiếu. Xem thử điều khiển trên điện thoại, kiểm tra tương thích và tải APK cho Android 8 trở lên.",
+    "typing": "Nhập chữ, gửi liên kết và nhấn Enter"
   },
   "zh": {
     "native": "简体中文",
@@ -74,9 +76,9 @@
     "setup": "安装",
     "languages": "语言",
     "phoneTitle": "掌上影院",
-    "intro": "切换视图预览手机遥控器。演示使用截图，不会发送指令。",
+    "intro": "预览从最新源码构建的遥控器的四个界面。截图使用示例数据，不会发送指令。",
     "direction": "导航、播放和调节音量",
-    "pointer": "移动指针、输入和发送链接",
+    "pointer": "移动指针或滑动导航",
     "controls": "切换信号源并打开应用",
     "focusTitle": "专为方向键设计",
     "focus": "金色边框显示焦点。长按 OK 隐藏应用或查看详情。选择 EN 可单独更改界面语言。",
@@ -96,7 +98,8 @@
     "close": "关闭",
     "zoomIn": "放大",
     "zoomOut": "缩小",
-    "description": "CineDeck 是一款仅 71 KiB 的 Android TV 和智能投影仪桌面。预览手机遥控器、检查兼容性并下载适用于 Android 8 及以上版本的 APK。"
+    "description": "CineDeck 是一款仅 71 KiB 的 Android TV 和智能投影仪桌面。预览手机遥控器、检查兼容性并下载适用于 Android 8 及以上版本的 APK。",
+    "typing": "输入文字、发送链接或按回车键"
   },
   "ja": {
     "native": "日本語",
@@ -107,9 +110,9 @@
     "setup": "設定",
     "languages": "言語",
     "phoneTitle": "手のひらの映画館",
-    "intro": "表示を切り替えてスマホの操作画面を確認できます。画像のみで、機器には送信しません。",
+    "intro": "最新のソースからビルドしたリモコンの4画面を紹介します。画像はサンプルデータを使い、端末にコマンドを送りません。",
     "direction": "移動、再生、音量調整",
-    "pointer": "ポインター移動、文字入力、リンク送信",
+    "pointer": "ポインター移動とスワイプ操作",
     "controls": "入力切替とアプリ起動",
     "focusTitle": "十字キーで快適に",
     "focus": "金色の枠が選択位置です。OK 長押しでアプリを非表示にしたり詳細を確認できます。EN で表示言語を変更できます。",
@@ -129,7 +132,8 @@
     "close": "閉じる",
     "zoomIn": "拡大",
     "zoomOut": "縮小",
-    "description": "CineDeck は Android TV とスマートプロジェクター向けの 71 KiB のランチャーです。スマホリモコンのプレビューと対応環境を確認して、Android 8 以降用の APK をダウンロードできます。"
+    "description": "CineDeck は Android TV とスマートプロジェクター向けの 71 KiB のランチャーです。スマホリモコンのプレビューと対応環境を確認して、Android 8 以降用の APK をダウンロードできます。",
+    "typing": "文字入力、リンク送信、Enter キー"
   },
   "ko": {
     "native": "한국어",
@@ -140,9 +144,9 @@
     "setup": "설치",
     "languages": "언어",
     "phoneTitle": "손안의 영화관",
-    "intro": "보기 모드를 선택해 리모컨을 살펴보세요. 이 데모는 스크린샷만 표시하며 명령을 보내지 않습니다.",
+    "intro": "최신 소스로 빌드한 리모컨의 네 가지 화면을 살펴보세요. 예시 데이터로 만든 화면이며 기기에 명령을 보내지 않습니다.",
     "direction": "이동, 재생, 음량 조절",
-    "pointer": "포인터 이동, 입력, 링크 전송",
+    "pointer": "포인터 이동 및 스와이프 탐색",
     "controls": "입력 전환 및 앱 실행",
     "focusTitle": "방향키에 맞춘 화면",
     "focus": "금색 테두리가 선택한 항목입니다. OK를 길게 눌러 앱을 숨기거나 정보를 확인하세요. EN에서 앱 언어를 변경할 수 있습니다.",
@@ -162,7 +166,8 @@
     "close": "닫기",
     "zoomIn": "확대",
     "zoomOut": "축소",
-    "description": "CineDeck은 Android TV와 스마트 프로젝터용 71 KiB 런처입니다. 휴대폰 리모컨을 미리 보고 호환성을 확인한 뒤 Android 8 이상용 APK를 다운로드하세요."
+    "description": "CineDeck은 Android TV와 스마트 프로젝터용 71 KiB 런처입니다. 휴대폰 리모컨을 미리 보고 호환성을 확인한 뒤 Android 8 이상용 APK를 다운로드하세요.",
+    "typing": "문자 입력, 링크 전송 및 Enter 키"
   },
   "es": {
     "native": "Español",
@@ -173,9 +178,9 @@
     "setup": "Instalación",
     "languages": "Idiomas",
     "phoneTitle": "El cine en tu bolsillo",
-    "intro": "Explora las tres vistas del mando. La demo usa capturas y no envía órdenes.",
+    "intro": "Explora las cuatro vistas del mando compilado desde el código fuente. Las capturas usan datos de ejemplo y no envían órdenes.",
     "direction": "Navega, reproduce y ajusta el volumen",
-    "pointer": "Mueve el cursor, escribe y envía enlaces",
+    "pointer": "Mueve el puntero o desliza para navegar",
     "controls": "Cambia de entrada y abre apps",
     "focusTitle": "Pensado para la cruceta",
     "focus": "Sigue el borde dorado. Mantén OK para ocultar una app o ver sus datos. Selecciona EN para cambiar solo el idioma de CineDeck.",
@@ -195,7 +200,8 @@
     "close": "Cerrar",
     "zoomIn": "Ampliar",
     "zoomOut": "Reducir",
-    "description": "CineDeck es un lanzador de 71 KiB para Android TV y proyectores. Prueba la vista previa del mando móvil y descarga el APK para Android 8 o superior."
+    "description": "CineDeck es un lanzador de 71 KiB para Android TV y proyectores. Prueba la vista previa del mando móvil y descarga el APK para Android 8 o superior.",
+    "typing": "Escribe, envía enlaces y pulsa Intro"
   },
   "fr": {
     "native": "Français",
@@ -206,9 +212,9 @@
     "setup": "Installation",
     "languages": "Langues",
     "phoneTitle": "Le cinéma dans la poche",
-    "intro": "Explorez les trois vues de la télécommande. Cette démo utilise des captures et ne transmet aucune commande.",
+    "intro": "Explorez les quatre écrans de la télécommande compilée depuis les sources. Les captures utilisent des données fictives et n’envoient aucune commande.",
     "direction": "Naviguer, lire et régler le volume",
-    "pointer": "Déplacer le curseur, écrire et envoyer des liens",
+    "pointer": "Déplacer le pointeur ou balayer pour naviguer",
     "controls": "Changer de source et ouvrir des applications",
     "focusTitle": "Pensé pour la croix directionnelle",
     "focus": "Suivez le cadre doré. Maintenez OK pour masquer une application ou voir ses détails. EN change la langue de CineDeck uniquement.",
@@ -228,7 +234,8 @@
     "close": "Fermer",
     "zoomIn": "Agrandir",
     "zoomOut": "Réduire",
-    "description": "CineDeck, un lanceur de 71 Kio pour Android TV et projecteurs. Découvrez la télécommande mobile et téléchargez l’APK pour Android 8 ou plus."
+    "description": "CineDeck, un lanceur de 71 Kio pour Android TV et projecteurs. Découvrez la télécommande mobile et téléchargez l’APK pour Android 8 ou plus.",
+    "typing": "Saisir du texte, envoyer des liens et valider"
   },
   "de": {
     "native": "Deutsch",
@@ -239,9 +246,9 @@
     "setup": "Einrichtung",
     "languages": "Sprachen",
     "phoneTitle": "Kino im Taschenformat",
-    "intro": "Entdecke die drei Ansichten der Fernbedienung. Die Demo zeigt Screenshots und sendet keine Befehle.",
+    "intro": "Erkunde vier Ansichten der aus dem Quellcode erstellten Fernbedienung. Die Bilder zeigen Beispieldaten und senden keine Befehle.",
     "direction": "Navigieren, abspielen und Lautstärke ändern",
-    "pointer": "Zeiger bewegen, tippen und Links senden",
+    "pointer": "Zeiger bewegen oder per Wischgeste navigieren",
     "controls": "Eingang wechseln und Apps öffnen",
     "focusTitle": "Für das Steuerkreuz gemacht",
     "focus": "Der goldene Rahmen zeigt die Auswahl. Halte OK für Details oder zum Ausblenden. EN ändert nur die Sprache von CineDeck.",
@@ -261,7 +268,8 @@
     "close": "Schließen",
     "zoomIn": "Vergrößern",
     "zoomOut": "Verkleinern",
-    "description": "CineDeck ist ein 71 KiB kleiner Launcher für Android TV und Projektoren. Sieh dir die Smartphone-Fernbedienung an und lade die APK für Android 8+ herunter."
+    "description": "CineDeck ist ein 71 KiB kleiner Launcher für Android TV und Projektoren. Sieh dir die Smartphone-Fernbedienung an und lade die APK für Android 8+ herunter.",
+    "typing": "Text eingeben, Links senden und bestätigen"
   },
   "pt": {
     "native": "Português",
@@ -272,9 +280,9 @@
     "setup": "Instalação",
     "languages": "Idiomas",
     "phoneTitle": "Cinema no seu bolso",
-    "intro": "Explore as três telas do controle. A demonstração usa imagens e não envia comandos.",
+    "intro": "Explore as quatro telas do controle compilado a partir do código-fonte. As capturas usam dados de exemplo e não enviam comandos.",
     "direction": "Navegue, reproduza e ajuste o volume",
-    "pointer": "Mova o cursor, digite e envie links",
+    "pointer": "Mova o ponteiro ou deslize para navegar",
     "controls": "Alterne entradas e abra apps",
     "focusTitle": "Feito para o direcional",
     "focus": "Siga a borda dourada. Segure OK para ocultar um app ou ver os detalhes. Selecione EN para alterar apenas o idioma do CineDeck.",
@@ -294,7 +302,8 @@
     "close": "Fechar",
     "zoomIn": "Ampliar",
     "zoomOut": "Reduzir",
-    "description": "CineDeck é um launcher de 71 KiB para Android TV e projetores. Veja o controle pelo celular, confira a compatibilidade e baixe o APK para Android 8 ou superior."
+    "description": "CineDeck é um launcher de 71 KiB para Android TV e projetores. Veja o controle pelo celular, confira a compatibilidade e baixe o APK para Android 8 ou superior.",
+    "typing": "Digite, envie links e pressione Enter"
   },
   "th": {
     "native": "ไทย",
@@ -305,9 +314,9 @@
     "setup": "ติดตั้ง",
     "languages": "ภาษา",
     "phoneTitle": "โรงหนังในมือคุณ",
-    "intro": "เลือกดูหน้าจอรีโมต ตัวอย่างนี้ใช้ภาพหน้าจอและไม่ส่งคำสั่งไปยังอุปกรณ์",
+    "intro": "ดูรีโมตทั้ง 4 หน้าจอที่สร้างจากซอร์สโค้ด ภาพใช้ข้อมูลตัวอย่างและไม่ส่งคำสั่งไปยังอุปกรณ์",
     "direction": "นำทาง เล่น และปรับเสียง",
-    "pointer": "เลื่อนตัวชี้ พิมพ์ และส่งลิงก์",
+    "pointer": "เลื่อนตัวชี้หรือปัดเพื่อนำทาง",
     "controls": "สลับอินพุตและเปิดแอป",
     "focusTitle": "ออกแบบมาเพื่อปุ่มทิศทาง",
     "focus": "กรอบสีทองแสดงรายการที่เลือก กด OK ค้างเพื่อซ่อนแอปหรือดูรายละเอียด เลือก EN เพื่อเปลี่ยนภาษาเฉพาะใน CineDeck",
@@ -327,6 +336,7 @@
     "close": "ปิด",
     "zoomIn": "ขยาย",
     "zoomOut": "ย่อ",
-    "description": "CineDeck ลอนเชอร์ขนาด 71 KiB สำหรับ Android TV และโปรเจกเตอร์ ดูตัวอย่างรีโมตบนมือถือ ตรวจสอบความเข้ากันได้ และดาวน์โหลด APK สำหรับ Android 8 ขึ้นไป"
+    "description": "CineDeck ลอนเชอร์ขนาด 71 KiB สำหรับ Android TV และโปรเจกเตอร์ ดูตัวอย่างรีโมตบนมือถือ ตรวจสอบความเข้ากันได้ และดาวน์โหลด APK สำหรับ Android 8 ขึ้นไป",
+    "typing": "พิมพ์ข้อความ ส่งลิงก์ และกด Enter"
   }
 }

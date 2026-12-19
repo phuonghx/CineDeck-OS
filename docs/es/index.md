@@ -10,11 +10,13 @@ Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/rel
 
 ## El cine en tu bolsillo
 
-Explora las tres vistas del mando. La demo usa capturas y no envía órdenes.
+Explora las cuatro vistas del mando compilado desde el código fuente. Las capturas usan datos de ejemplo y no envían órdenes.
 
 - **Control** — Navega, reproduce y ajusta el volumen
 
-- **Panel táctil** — Mueve el cursor, escribe y envía enlaces
+- **Panel táctil** — Mueve el puntero o desliza para navegar
+
+- **Teclado** — Escribe, envía enlaces y pulsa Intro
 
 - **Sistema** — Cambia de entrada y abre apps
 

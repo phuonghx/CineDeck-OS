@@ -10,11 +10,13 @@ Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/rel
 
 ## Le cinéma dans la poche
 
-Explorez les trois vues de la télécommande. Cette démo utilise des captures et ne transmet aucune commande.
+Explorez les quatre écrans de la télécommande compilée depuis les sources. Les captures utilisent des données fictives et n’envoient aucune commande.
 
 - **Télécommande** — Naviguer, lire et régler le volume
 
-- **Pavé tactile** — Déplacer le curseur, écrire et envoyer des liens
+- **Pavé tactile** — Déplacer le pointeur ou balayer pour naviguer
+
+- **Clavier** — Saisir du texte, envoyer des liens et valider
 
 - **Système** — Changer de source et ouvrir des applications
 

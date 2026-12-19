@@ -10,11 +10,13 @@ Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/rel
 
 ## Cinema no seu bolso
 
-Explore as três telas do controle. A demonstração usa imagens e não envia comandos.
+Explore as quatro telas do controle compilado a partir do código-fonte. As capturas usam dados de exemplo e não enviam comandos.
 
 - **Controle** — Navegue, reproduza e ajuste o volume
 
-- **Touchpad** — Mova o cursor, digite e envie links
+- **Touchpad** — Mova o ponteiro ou deslize para navegar
+
+- **Teclado** — Digite, envie links e pressione Enter
 
 - **Sistema** — Alterne entradas e abra apps
 

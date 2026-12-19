@@ -10,11 +10,13 @@ Android 8+ · APK 71 KiB · [v1.0.0](https://github.com/phuonghx/CineDeck-OS/rel
 
 ## Kino im Taschenformat
 
-Entdecke die drei Ansichten der Fernbedienung. Die Demo zeigt Screenshots und sendet keine Befehle.
+Erkunde vier Ansichten der aus dem Quellcode erstellten Fernbedienung. Die Bilder zeigen Beispieldaten und senden keine Befehle.
 
 - **Fernbedienung** — Navigieren, abspielen und Lautstärke ändern
 
-- **Touchpad** — Zeiger bewegen, tippen und Links senden
+- **Touchpad** — Zeiger bewegen oder per Wischgeste navigieren
+
+- **Tastatur** — Text eingeben, Links senden und bestätigen
 
 - **System** — Eingang wechseln und Apps öffnen
 
